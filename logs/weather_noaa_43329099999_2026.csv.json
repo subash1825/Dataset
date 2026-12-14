@@ -1,0 +1,10 @@
+{
+  "file": "raw\\weather\\noaa_43329099999_2026.csv",
+  "url": "https://www.ncei.noaa.gov/data/global-hourly/access/2026/43329099999.csv",
+  "kind": "observed",
+  "provider": "NOAA",
+  "license": "US government public data",
+  "retrieved_at": "2026-09-20T06:04:12.220360+00:00",
+  "status": "access-blocked",
+  "error": "404 Client Error: Not Found for url: https://www.ncei.noaa.gov/data/global-hourly/access/2026/43329099999.csv"
+}

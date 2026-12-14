@@ -1,0 +1,11 @@
+{
+  "file": "raw\\terrain\\copernicus_n11_e078.tif",
+  "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N11_00_E078_00_DEM/Copernicus_DSM_COG_10_N11_00_E078_00_DEM.tif",
+  "kind": "modelled DSM",
+  "provider": "Copernicus DEM",
+  "license": "Copernicus DEM free licence; retain attribution",
+  "retrieved_at": "2026-09-20T06:08:00.319791+00:00",
+  "status": "collected",
+  "bytes": 44046827,
+  "sha256": "dcc1e8c6820f73fe81bc9121f8c308ca6bdc289a338ad9bb9a6a69a540d7692a"
+}

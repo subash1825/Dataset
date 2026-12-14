@@ -1,0 +1,11 @@
+{
+  "file": "raw\\air_quality\\cpcb_portal.html",
+  "url": "https://airquality.cpcb.gov.in/ccr/",
+  "kind": "portal only",
+  "provider": "CPCB",
+  "license": "Unverified",
+  "retrieved_at": "2026-09-20T05:56:52.864314+00:00",
+  "status": "collected",
+  "bytes": 92376,
+  "sha256": "3af1d4e3e94dbd8a8cdf36e20b61a0d4a8dff38134860896927e84d6641cfd95"
+}

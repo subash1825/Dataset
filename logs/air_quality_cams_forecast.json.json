@@ -1,0 +1,11 @@
+{
+  "file": "raw\\air_quality\\cams_forecast.json",
+  "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=11.748&longitude=79.771&hourly=pm10,pm2_5,carbon_monoxide,nitrogen_dioxide,sulphur_dioxide,ozone&past_days=1&forecast_days=5&timezone=UTC",
+  "kind": "modelled CAMS; not station measurements",
+  "provider": "CAMS/Open-Meteo",
+  "license": "CC BY 4.0; CAMS attribution",
+  "retrieved_at": "2026-09-20T05:55:36.774419+00:00",
+  "status": "collected",
+  "bytes": 7628,
+  "sha256": "c4e56b59500646b2e6120ce33faa8f89604a14817565a5b10695e16244782c0d"
+}

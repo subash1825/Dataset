@@ -1,0 +1,26 @@
+[
+  {
+    "label": "2015 strongest 6h ERA5 rainfall (67.6 mm)",
+    "scenarioType": "rainfall",
+    "totalRainfallMm": 67.6,
+    "durationHours": 6,
+    "periodEndUTC": "2015-11-08 23:30:00+00:00",
+    "source": "Open-Meteo / ERA5 point reanalysis; not a measured flood event"
+  },
+  {
+    "label": "2020 strongest 6h ERA5 rainfall (74.4 mm)",
+    "scenarioType": "rainfall",
+    "totalRainfallMm": 74.4,
+    "durationHours": 6,
+    "periodEndUTC": "2020-11-25 22:30:00+00:00",
+    "source": "Open-Meteo / ERA5 point reanalysis; not a measured flood event"
+  },
+  {
+    "label": "2025 strongest 6h ERA5 rainfall (47.8 mm)",
+    "scenarioType": "rainfall",
+    "totalRainfallMm": 47.8,
+    "durationHours": 6,
+    "periodEndUTC": "2025-11-29 15:30:00+00:00",
+    "source": "Open-Meteo / ERA5 point reanalysis; not a measured flood event"
+  }
+]

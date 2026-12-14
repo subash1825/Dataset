@@ -1,0 +1,63 @@
+<cap:alert xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2">
+<cap:identifier>IN-1789875845073013_13</cap:identifier>
+<cap:sender>Uttar-Pradesh-SDMA</cap:sender>
+<cap:sent>2026-09-20T09:15:39+05:30</cap:sent>
+<cap:status>Actual</cap:status>
+<cap:msgType>Update</cap:msgType>
+<cap:scope>Public</cap:scope>
+<cap:restriction/>
+<cap:addresses/>
+<cap:note/>
+<cap:references>CWC,IN-1789875845073013_5,2026-09-20T09:13:44+05:30</cap:references>
+<cap:incidents/>
+<cap:info>
+<cap:language>en-IN</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Flood</cap:event>
+<cap:urgency>Future</cap:urgency>
+<cap:severity>Moderate</cap:severity>
+<cap:certainty>Possible</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-09-20T08:00:00+05:30</cap:effective>
+<cap:onset>2026-09-20T09:15:39+05:30</cap:onset>
+<cap:expires>2026-09-21T09:00:00+05:30</cap:expires>
+<cap:headline>River Ghaghra  at Ayodhya in Ayodhya district of Uttar Pradesh continues to flow in above normal flood situation at 8:00 am today.</cap:headline>
+<cap:description>River Ghaghra  at Ayodhya in Ayodhya district of Uttar Pradesh continues to flow in above normal flood situation at 8:00 am today. At 8:00 am, it was flowing at a level of 92.08 m with falling trend which is 0.35 m above its Warning Level of 91.73 m and 0.65 m below its Danger Level of 92.73 m.</cap:description>
+<cap:instruction/>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1789875845073013</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>Ghaghra , Ayodhya, Ayodhya, Uttar Pradesh</cap:areaDesc>
+<cap:altitude>26.81</cap:altitude>
+<cap:ceiling>82.21</cap:ceiling>
+</cap:area>
+</cap:info>
+<cap:info>
+<cap:language>HI</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Flood</cap:event>
+<cap:urgency>Future</cap:urgency>
+<cap:severity>Moderate</cap:severity>
+<cap:certainty>Possible</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-09-20T08:00:00+05:30</cap:effective>
+<cap:onset>2026-09-20T09:15:39+05:30</cap:onset>
+<cap:expires>2026-09-21T09:00:00+05:30</cap:expires>
+<cap:headline>उत्तर प्रदेश के अयोध्या ज़िले में अयोध्या में घाघरा नदी आज सुबह 8:00 बजे सामान्य से ऊपर बाढ़ की स्थिति में बह रही है।</cap:headline>
+<cap:description>River Ghaghra  at Ayodhya in Ayodhya district of Uttar Pradesh continues to flow in above normal flood situation at 8:00 am today. At 8:00 am, it was flowing at a level of 92.08 m with falling trend which is 0.35 m above its Warning Level of 91.73 m and 0.65 m below its Danger Level of 92.73 m.</cap:description>
+<cap:instruction/>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1789875845073013</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>Ghaghra , Ayodhya, Ayodhya, Uttar Pradesh</cap:areaDesc>
+<cap:altitude>26.81</cap:altitude>
+<cap:ceiling>82.21</cap:ceiling>
+</cap:area>
+</cap:info>
+</cap:alert>

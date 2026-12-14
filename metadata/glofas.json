@@ -1,0 +1,14 @@
+{
+  "latitude": 11.725006,
+  "longitude": 79.775024,
+  "generationtime_ms": 0.3796815872192383,
+  "utc_offset_seconds": 0,
+  "timezone": "GMT",
+  "timezone_abbreviation": "GMT",
+  "elevation": 7.0,
+  "daily_units": {
+    "time": "iso8601",
+    "river_discharge": "m\u00c2\u00b3/s"
+  },
+  "data_status": "unavailable: all 38 discharge values null"
+}

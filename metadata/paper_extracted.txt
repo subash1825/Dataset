@@ -1,0 +1,1668 @@
+PAGE 1
+Sustainable Cities and Society 101 (2024) 105113
+Available online 16 December 2023
+2210-6707/© 2023 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/).
+Contents lists available at ScienceDirect
+Sustainable Cities and Society
+journal homepage: www.elsevier.com/locate/scs
+Cross-domain flood risk assessment for smart cities using dynamic
+knowledge graphs
+Markus Hofmeister a,b,c, George Brownbridge c, Michael Hillman c, Sebastian Mosbach a,b,c,
+Jethro Akroyd a,b,c, Kok Foong Lee b, Markus Kraft a,b,c,d,∗
+a Department of Chemical Engineering and Biotechnology, University of Cambridge, Philippa Fawcett Drive, Cambridge CB3 0AS, United Kingdom
+b Cambridge Centre for Advanced Research and Education in Singapore (CARES), CREATE Tower #05-05, 1 Create Way, Singapore 138602, Singapore
+c CMCL Innovations, Sheraton House, Cambridge CB3 0AX, United Kingdom
+d The Alan Turing Institute, London NW1 2DB, United Kingdom
+A R T I C L E
+I N F O
+Keywords:
+Knowledge graph
+Digital twin
+Smart city
+Flood assessment
+Interoperability
+A B S T R A C T
+This paper investigates the usage of knowledge graphs to bridge the gap between current data silos in deriving
+a holistic perspective on the impact of flooding. It builds on the idea of connected digital twins based
+on the World Avatar dynamic knowledge graph to deploy an ecosystem of autonomous software agents to
+continuously ingest new real-world information and operate on it. Multiple publicly available yet isolated
+data sources, including geospatial building information and property sales data as well as real-time river
+levels, weather observations, and flood warnings, are connected to instantiate a semantically rich ecosystem
+of knowledge, data, and computational capabilities to provide cross-domain insights in projected flooding
+events and their potential impact on population and built infrastructure. The extensibility of the proposed
+approach is highlighted by further integrating power, water, and telecoms infrastructure as part of the very
+same system, in order to analyse flood-induced asset failures and their propagation across networks. The World
+Avatar promotes evidence-based decision making during several disaster management phases, supporting both
+tactical and strategic risk assessments, which supports the United Nations Sustainable Development Goal 11
+to improve the assessment of vulnerability, exposure, and risk of communities imposed by flooding events.
+1. Introduction
+Floods affect more people than any other type of natural disaster
+and the number of flood-related disasters is continuously increasing,
+endangering lives and leading to heavy economic losses (European
+Commission, 2023; Mughal, Shaikh, Wagan, Khand, & Hassan, 2021).
+As climate change is likely to amplify climate variability, with extreme
+weather events becoming more severe and more frequent (Hay, Gómez-
+Palacio, & Martyn, 2017; Mughal et al., 2021), especially devastating
+but short-duration urban floods are on the rise (Pour, Wahab, Shahid,
+Asaduzzaman, & Dewan, 2020). The United Nations, in its Sustainable
+Development Goals, has called for a transition from just responding
+to flood events to assessing the vulnerability, exposure, and risk of
+communities with the ultimate goal of mitigating potential devastat-
+ing impacts. The European Union implemented a framework which
+requires all member states to identify and assess relevant flood areas,
+evaluate assets and humans at risk in these areas, and implement
+measures to reduce identified flood risk (European Commission, 2023).
+∗Corresponding author at: Department of Chemical Engineering and Biotechnology, University of Cambridge, Philippa Fawcett Drive, Cambridge CB3 0AS,
+United Kingdom.
+E-mail addresses: mh807@cam.ac.uk (M. Hofmeister), mk306@cam.ac.uk (M. Kraft).
+The UK Environment Agency’s National Flood Risk Assessment shows
+that there are 2.4 million properties at risk of flooding from rivers and
+the sea in England, with further 2.8 million properties being susceptible
+to surface water flooding (Environment Agency, 2009). The expected
+annual damage to residential and non-residential properties at risk
+of flooding from rivers and the sea in England is estimated at more
+than £1bn. On top of that, a detailed ‘‘future flood map’’ of Britain,
+simulating the impact of flooding due to climate change, suggests that
+annual flood damage could increase by another 20% if carbon emission
+reduction pledges are not met (Gill & Stephens, 2023).
+Floods are very complex phenomena involving a large number of
+stakeholders and domain experts to collaborate seamlessly to ensure
+comprehensive risk analyses as well as efficient emergency planning
+and response (Wrachien, Garrido, Mambretti, & Requena, 2012). A
+holistic assessment of floods and their potential impacts requires a
+cross-domain perspective, considering population, the built environ-
+ment, network assets, the natural environment as well as functional
+https://doi.org/10.1016/j.scs.2023.105113
+Received 6 June 2023; Received in revised form 3 October 2023; Accepted 9 December 2023
+
+PAGE 2
+Sustainable Cities and Society 101 (2024) 105113
+2
+M. Hofmeister et al.
+Nomenclature
+API
+Application Programming Interface
+BHA
+Building Height Attribute (OS Premium
+dataset)
+CReDo
+Climate Resilience Demonstrator
+EA
+Environment Agency
+EPC
+Energy Performance Certificate
+GeoSPARQL
+Geographic Query Language for RDF Data
+GIS
+Geographic Information System
+KG
+Knowledge Graph
+OS
+Ordnance Survey
+PM10
+Particulate Matter less than 10 μm in
+diameter
+PM2.5
+Particulate Matter less than 2.5 μm in
+diameter
+SOS
+Sensor Observation Service
+TWA
+The World Avatar
+UK-AIR
+UK Air Information Resource
+UKHPI
+UK House Price Index
+UPRN
+Unique Property Reference Number
+URI
+Uniform Resource Identifier
+dependencies between all those entities (Hipel, Kilgour, & Fang, 2011).
+Current challenges in urban flood management comprise multiple di-
+mensions: improving the accuracy and timeliness of flood forecasting
+models by capturing localised and rapid changes in urban environments
+(First Street Foundation, 2023); fostering coordination and collabo-
+ration among multiple stakeholders, including government agencies,
+emergency responders, urban planners, and the public; creating a com-
+prehensive fact-basis for effective decision-making by increasing real-
+time monitoring of relevant parameters, such as rainfall intensity, water
+levels, and infrastructure conditions (European Commission, Coper-
+nicus, 2023); and ensuring adequate integration of data from differ-
+ent sources, systems, and stakeholders to maintain a comprehensive,
+aligned, and up-to-date overview of any flood hazard situation.
+One of the coping strategies includes better flood predictions and
+earlier warnings based on increasing amounts of sensor data and ad-
+vancing modelling capabilities (Bates et al., 2021; Codestream Solu-
+tions Pte Ltd, 2023). While this targets the real-time data availability
+constraint, this also amplifies potential interoperability issues due to
+heterogeneous types and formats. Multiple tailored platform solutions
+exist to consolidate flood related data and partially also assess impacts
+with regards to people and building stock at risk, such as FloodFac-
+tor (First Street Foundation, 2023), FloodMapp (Codestream Solutions
+Pte Ltd, 2023), or GIS solutions built on ArcGIS’ Living Atlas of the
+World (Dorman & Banerjee, 2016; Esri Disaster Response Program,
+2023); however, all of them are quite limited in scope (i.e., all tar-
+get individual cities or regions within the USA) and are not easily
+extensible due to proprietary data models. Fragmentation and different
+schemas to represent data result in high friction when exchanging and
+integrating data between stakeholders and potentially lack the capabil-
+ity to disambiguate complex relationships across domains. Ontologies
+can foster interoperability and resolve such ambiguities by provid-
+ing aligned and unique descriptions for relevant concepts and their
+relationships (Wrachien et al., 2012). They help to avoid miscommu-
+nication between stakeholders stemming from naming inconsistencies
+across multiple domains and support context-aware information re-
+trieval in interdisciplinary settings, such as flood management. Graph
+technology provides the opportunity to instantiate ontologies and con-
+nect data about various aspects of disaster management and response
+into a network of entities and their interconnections (Johnson et al.,
+2022). Utilising graph theory models in the analysis of infrastructure
+dependencies has been proven to be a robust approach to identify
+potential risk exposure pathways and system vulnerabilities, enhancing
+overall system resilience (O’Neill, 2013, 2017).
+The World Avatar dynamic knowledge graph is designed as open
+system to foster interoperability and effectively address cross-domain
+questions, such as where flooding is occurring and whether it represents
+a risk (Akroyd, Mosbach, Bhave, & Kraft, 2021). It combines ontologies
+(i.e., data definitions) with actual data instances (i.e., from (open)
+APIs), and computational services operating on the instantiated data
+(i.e., so-called agents). It follows a system of systems approach where
+individual task-oriented agents and their interplay help to describe a
+complex behaviour to gain comprehensive understanding and foster
+informed decisions. Multiple agents can be connected using the so-
+called Derived Information Framework (Bai et al., 2024) to ensure
+that newly instantiated information automatically traverses through
+the entire graph, including required updates to all dependent infor-
+mation. This infrastructure enables the dynamic assessment of latest
+value at risk whenever new flood information is ingested (Hofmeis-
+ter et al., 2023), while capturing accurate provenance information
+related to pertinent inputs and involved agents. Moreover, several
+digital twins can work collectively to provide complementary per-
+spectives and broader insights on flooding events. For example, the
+Climate Resilience Demonstrator digital twin, developed by the Na-
+tional Digital Twin programme, integrates asset and flood datasets,
+failure models, and system impact analyses to understand the effects of
+extreme weather, particularly flooding, on energy, water, and telecoms
+networks (Digital Twin Hub, 2022). The demonstrator reveals how
+potential asset failures propagate both within but also across networks
+to enhance infrastructure resilience in the face of climate change.
+The purpose of this paper is to demonstrate the capabilities of
+the World Avatar to dynamically ingest heterogeneous data from a
+variety of previously isolated sources to provide a more holistic view
+on flooding. Sequences of autonomous software agents are deployed to
+automatically assess potential impacts of expected flooding events with
+regards to population and built infrastructure at risk. The versatility of
+this approach is demonstrated by combining both tactical short-term
+as well as strategic long-term perspectives as part of the very same
+system, highlighted by integrating scenario analyses of flood-induced
+asset failures and their propagation across networks into the dynamic
+evaluation of affected people and buildings. Although this proof of
+concept employs open data and simplified models for demonstration,
+the suggested framework of interconnected agents for automated in-
+formation cascading can easily be extended to accommodate more
+complex flood impact evaluation models. Furthermore, it can also be
+adapted to address similar cross-domain interoperability challenges
+within the broader smart city ecosystem.
+The structure of this paper is as follows: Section 2 summarises
+existing flood tools and previous technical works; Section 3 introduces
+the target use case, relevant data sources and details on the knowledge
+graph instantiation; Section 4 highlights the results and gained insights
+from the knowledge graph-based digital twin; and Section 5 concludes
+the work.
+2. Background
+Goal 11 of the UN Sustainable Development Goals (United Nations,
+2021) recognises disaster risk reduction as an integral part of social
+and economic development. Numerous studies have been conducted
+to create detailed understanding of flood risks and vulnerabilities to
+support strategic planning: Chang et al. (2021) have created an ur-
+ban flood vulnerability index using a social–ecological–technological
+systems vulnerability framework to examine the complexity of urban
+floods. A generic framework for multi-dimensional risk assessment
+has been proposed by Ekmekcioğlu, Koc, and Özger (2022) to priori-
+tise certain city districts regarding flood hazard, flood vulnerability,
+
+PAGE 3
+Sustainable Cities and Society 101 (2024) 105113
+3
+M. Hofmeister et al.
+and flood risk based on a multi-tiered comprehensive decision-making
+procedure. Given the increasing importance of urban flash floods, Mo-
+htar, Abdullah, Maulud, and Muhammad (2020) have developed an
+integrated flash flood index to assess susceptibility, vulnerability, and
+socio-economic impact of urban flash floods, in particular with regards
+to buildings and infrastructure. The main purpose of all these efforts
+is to identify vulnerable flood-prone areas and provide assistance in
+improving resilience and mitigation plans.
+Flood-induced damages to infrastructure networks can be costly,
+and are, compared to extensive research on impact on communities and
+economies, rather under-researched (Najafi, Zhang, & Martyn, 2021).
+For example, in the 2007 summer floods in the UK, of the £4bn damage
+to the economy, approximately £670 m was credited to damages to
+critical infrastructure (Hammond, Chen, Djordjević, Butler, & Mark,
+2013). O’Neill (2013) applied graph theory models to infrastructure
+dependency analysis in risk management and proposed the so-called
+strongest-path method as a modelling paradigm to discover pathways
+of exposure and cascades of consequences: Significant actors are rep-
+resented as entities and interactions between entities are captured as
+relationships between them, forming a directed graph with entities as
+nodes and interactions as edges, with weights representing their level
+of dependence. Subsequently, graph analysis can be used to investigate
+all potential pathways of exposure to risk, regardless of their level of
+indirectness or complexity. The strongest-path method quantifies loss
+by its degree of impact and likelihood of occurrence, leveraging direct
+expert knowledge about entities and their dependencies without the
+need for any simulation (O’Neill, 2013, 2017). Since this approach
+supports both path and impact analyses, it enables the effective priori-
+tisation of risks to identify critical vulnerabilities and improve network
+resilience (O’Neill, 2017). Using the strongest path method, the impact
+of compound flooding (i.e., pluvial (rain), fluvial (rivers), and coastal
+flood) and its cascading effects on infrastructure systems in densely
+populated coastal areas has been studied by Najafi et al. (2021). While
+this work provides insights into potential failure cascades, it relies
+on expert judgement to create logical connections between individual
+assets and is limited to static analyses.
+The Climate Resilience Demonstrator (CReDo) (Akroyd et al., 2022)
+builds on and extends the approach proposed by O’Neill (2013) to
+investigate the impact of extreme weather events, in particular flood-
+ing, on the energy, water and telecoms networks. This effort aims to
+pinpoint vulnerabilities and potential asset failure cascades to increase
+overall system resilience at lowest possible cost (Digital Twin Hub,
+2022). It has been proven that infrastructure hardening is both in-
+adequate and unaffordable (Hay et al., 2017), emphasising the need
+for such holistic system of systems approaches (Hay, Karney, & Mar-
+tyn, 2019). The CReDo digital twin uses information about the type,
+operational state, and location of each asset as well as the physical
+and logical connectivity between them to resolve the cascade of effects
+caused by a failure in any of the networks. The digital twin is based on
+the World Avatar (TWA) dynamic knowledge graph (KG), introduced
+in Section 2.3, to combine a description of the assets with data from
+flood simulations for different climate change scenarios. The use of
+KG technology ensures the creation of an extensible ecosystem for
+connected digital twins that support the interoperability of distributed
+data across sectors, and ensures that data are connected, discoverable
+and queryable via a uniform interface (Akroyd et al., 2021). Based
+on Semantic Web technology and decentralisation, TWA mitigates the
+risk of steady value concentration in specific infrastructure nodes as
+discussed by Hay et al. (2017).
+Flood impacts vary with time. In the short term, they pose risks to
+life, cause property damage, disrupt business operations, and lead to
+infrastructure failures (e.g., transport and electricity networks). In the
+medium term, contaminated flood waters increase the risk of the spread
+of diseases. In the long term, flooding-induced disruptions can have
+economic consequences beyond the immediately affected region (Ham-
+mond et al., 2013). Much research has been conducted in the area
+of short-term flood impact assessment, either using simulated flood
+scenarios or the post-evaluation of actual flood events (Bates et al.,
+2021; Hammond et al., 2013; Rebally, Valeo, He, & Saidi, 2021). While
+flooding does threaten structures, it impacts economic activity, and
+hence livelihood and communities both directly and indirectly, to a
+much greater extent (Hipel et al., 2011). It has been shown that the
+value of these operations far exceeds the value of the structures that
+contain them (Hay et al., 2017, 2019). Consequently, true losses from
+flooding events extend far beyond sole physical damage and encompass
+the impairment of vital operations and functions the affected infras-
+tructure was meant to support. Flood impacts can be categorised as
+tangible (property damage or financial losses) and intangible (loss of
+life, environmental impacts, etc.). Another distinction is between direct
+impacts (resulting from immediate physical contact with floodwater)
+and indirect damage (induced by direct impacts, e.g., stock price re-
+duction). Direct tangible damage represents the best understood class of
+flood impacts and encompasses physical harm to properties, contents,
+and infrastructure due to direct exposure to floodwaters (Hammond
+et al., 2013); however, the majority of the works focuses on static
+evaluations and scenario planning instead of providing a live view on
+value at risk for a current flood hazard.
+Credible estimates of flood impacts are important to provide de-
+cision support and allow for efficient resource allocation and risk
+management
+(Hammond et al., 2013; Sieg & Thieken, 2022). The
+assessment may cover environmental, economic, and social perspec-
+tives, or all three. To integrate the different perspectives, either a
+common metric can be applied (i.e., almost always in monetary terms),
+or impacts can be assessed using multi-criteria techniques (Hipel et al.,
+2011). Flood impacts on buildings, infrastructure, and land-use are
+commonly assessed using damage functions that link expected damage
+to flood characteristics such as extent, depth and flow velocity (Bates
+et al., 2021; Rebally et al., 2021; Sieg & Thieken, 2022). Damage
+functions exist in various complexities and often distinguish between
+different asset types. It has been shown that the influence of different
+damage models is small compared to the influence of different hazard
+and exposure maps used to identify flood-affected objects (Sieg &
+Thieken, 2022).
+2.1. Existing flood tools
+The European Flood Awareness System offers an early warning
+system for real-time monitoring and forecasting of floods across Europe,
+aiding in flood preparedness and response. It supports preparatory
+measures for anticipated flood events; however, data access is lim-
+ited to partners and is not publicly available (European Commission,
+Copernicus, 2023). The UK, however, provides a rich body of data
+enabling the creation of high-resolution, high-accuracy flood hazard
+datasets to provide indications of the magnitude and probability of
+flooding. While several publicly available flood assessment tools exist
+to provide some consolidated insights, most of them remain limited
+to individual domains. For example, a live flood map (Met Office and
+Environment Agency, 2022) shows current flood warnings together
+with current readings for river, sea, groundwater, and rainfall levels,
+and the expected flood risk over the next 5 days. Additionally, sepa-
+rate governmental services are available to raise notifications for all
+registered users in the vicinity of issued flood warnings. However,
+none of the available tools provides real cross-domain insights, such as
+assessing the impacts of a potential flood in terms of people and built
+infrastructure at risk. Our work addresses this gap, partially inspired
+by related efforts in the United States, such as FloodFactor (First Street
+Foundation, 2023) or FloodMapp (Codestream Solutions Pte Ltd, 2023).
+FloodFactor (First Street Foundation, 2023) provides a free online
+tool that equips individuals with the ability to understand whether a
+property has flooded in the past or is currently at risk, and how that
+risk is likely to change over time. It supports estimating damage cost
+associated with flooding and highlights infrastructure and community
+
+PAGE 4
+Sustainable Cities and Society 101 (2024) 105113
+4
+M. Hofmeister et al.
+risks. It relies on a comprehensive flood model initially developed
+by Bates et al. (2021), which analyses flood hazards (including pluvial,
+fluvial, tidal events, and storm surge), projects future climate scenarios,
+incorporates local adaptation, and validates against modelled historic
+floods as well as satellite images and government records. Originally
+aimed to provide the general public with insights into the effects
+of flooding events on property values (i.e., to level the playing field
+compared to institutional investors, and promote greater awareness
+of flooding within society), FloodFactor has evolved into one of the
+most precise probabilistic flood models available in the United States. It
+includes the analysis of flood risk for social facilities, critical infrastruc-
+ture, commercial properties, and roads; however, it does not provide
+insights into failure cascading and is rather focused on static scenario
+analyses, such as estimating the total share of infrastructure assets at
+risk.
+FloodMapp (Codestream Solutions Pte Ltd, 2023) provides real-time
+flood intelligence tools for emergency managers, with tailored products
+for each stage of the disaster management cycle: flood forecast live
+mapping up to seven days before a flood event to plan evacuations and
+protect sites and assets (updated hourly); real-time flood inundation
+extents and depths mapping during a flood event to maintain situa-
+tional awareness and take targeted actions (updated every 15 min); and
+detailed flood depth and inundation maps immediately after a flood
+event to rapidly assess damage and initiate recovery. The service is not
+open access and currently limited to the United States and Australia,
+where real-time and forecast rainfall, tidal and river height data are
+used together with machine learning techniques to create a dynamic
+1 m resolution flood inundation and extent model. However, the focus
+is clearly on providing dynamic high-resolution flood mapping instead
+of up-to-date impact assessments.
+The strongest-path paradigm introduced by O’Neill (2013) (O’Neill,
+2017) has expanded into generalised modelling solutions for infrastruc-
+ture resilience. The approach has inspired various software applica-
+tions, including RiskLogik and the Tom Sawyer Graph Editors Toolkit,
+serving as an effective tool to model our interconnected world. Nev-
+ertheless, its primary strength lies in strategic and scenario analyses,
+rather than real-time data integration, and it is not openly accessible.
+2.2. Ontologies and knowledge graphs
+Ontologies are formal representations of knowledge capturing con-
+cepts, relationships, and properties within a specific domain. They
+provide a structured framework for organising and sharing informa-
+tion in a machine-readable format. Representing data using ontolo-
+gies results in the formation of directed graphs, so-called knowledge
+graphs (KGs), where nodes define entities and data (i.e., concepts or
+instances) and edges denote their relationships (Akroyd et al., 2021).
+KGs provide an extensible data structure that is well suited to rep-
+resent arbitrarily structured data and which can be hosted decen-
+tralised, i.e., distributed over the internet, using Semantic Web tech-
+nology (Berners-Lee, Hendler, & Lassila, 2001). This takes the form of
+Linked Data (Bizer, Heath, & Berners-Lee, 2011), where every concept
+and relation can be referenced back to its definition, making infor-
+mation discoverable across the web and providing additional context
+information to enable machine readability and automation.
+Linked Data supports FAIR data principles (Wilkinson et al., 2016)
+which help to overcome interoperability issues due to information silos,
+improve data clarity, and resolve inconsistencies. Linked Data enables
+the interconnection of diverse datasets by utilising subject–predicate–
+object triples, where the subject represents a resource, the predicate
+indicates a specific property or relationship, and the object represents
+a value or another resource. In the context of flood risk, an ontology
+could define concepts like River, WaterLevel, and Damage, while
+Linked Data could connect these concepts through subject–predicate–
+object triples, such as River A – has – WaterLevel X or River A
+– causes – Damage Y.
+The use of KGs has gained traction as a vital technology for offering
+machine-interpretable, semantic information about real-world entities
+on a large scale. For example, Johnson et al. (2022) have presented
+a scalable workflow for merging data from OpenStreetMap, Microsoft
+USA building footprint layer, and the OpenAddress project to create
+a comprehensive KG of urban infrastructure data. Machine learning
+models are applied to the KG to infer and populate potential gaps in
+order to ensure availability of important information for emergency
+responders in case of a flood event. GeoSPARQL (Open Geospatial
+Consortium, 2012) queries are used to assess both built infrastructure
+and demographics at risk of flooding; however, no dynamic data assim-
+ilation is supported and a new KG needs to be created on demand for
+each new analysis.
+2.3. The World Avatar
+The World Avatar project (Akroyd et al., 2021) aims to create a
+digital ‘avatar’ of the world. The fundamental idea behind TWA is the
+creation of an all-encompassing world model to foster interoperability
+between previously isolated but conceptually connected domains, both
+in terms of knowledge and data. Initially centred around chemical
+and process engineering (Kraft & Mosbach, 2010; Zhou, Eibeck, Lim,
+Krdzavac, & Kraft, 2019), TWA has meanwhile expanded to address
+decarbonisation challenges in the energy sector (Devanand et al., 2020;
+Savage, Akroyd, Mosbach, Hillman, et al., 2022; Savage, Akroyd, Mos-
+bach, Krdzavac, et al., 2022) and overcome interoperability constraints
+during city planning (Chadzynski, Li, et al., 2023; Chadzynski et al.,
+2022; Chadzynski, Silvennoinen, et al., 2023). Consistent semantic
+descriptions of relevant concepts as well as their relationships are
+provided by ontologies. The digital world is represented using a dy-
+namic KG that contains concepts and data that describe the world
+together with an ecosystem of autonomous computational agents to
+simulate its behaviour. Computational agents are software tools which
+are described ontologically and are themselves parts of the KG. This
+allows computational capabilities to become discoverable themselves,
+which means that the graph provides information about its data as well
+as what could be done with it. A conceptual illustration of TWA is
+shown in Fig. 1.
+TWA is modular and scalable by design, supporting both decen-
+tralisation and interoperability across heterogeneous data sources and
+software. The intelligent agents integrated within TWA function as ex-
+ecutable knowledge components, ensuring the system remains current
+in time and self-evolving. TWA offers utility in three key aspects: (1)
+providing cross-domain insights into the current state of the world,
+(2) controlling real-world entities, and (3) facilitating complex what-if
+scenario analyses. As everything is connected (i.e., data, concepts, and
+agents), this design enables a system of systems approach to create an
+ecosystem of connected digital twins. Compared to platform solutions,
+TWA promotes open protocols and standards to avoid potential lock-in
+effects and surging switching cost.
+The Derived Information Framework (Bai et al., 2024) is a
+knowledge-graph-native solution for tracking data dependencies and
+managing information flow within TWA. It is focused on data prove-
+nance, aiming to identify the source of information and how it has
+been obtained. By representing intrinsic dependencies within the KG,
+it enables autonomous data handling by agents with the ability of
+information to cascade automatically through the KG. In flooding con-
+texts, this capability can be deployed to automatically assess potential
+impacts on population and building stock: Multiple input agents collect
+(real-time) data from various publicly available sources (detailed in
+Section 3.1) to create an accurate representation of the built envi-
+ronment as well as environmental conditions of the real world within
+TWA. Subsequently, three autonomous agents, connected through the
+Derived Information Framework, ensure that all dependent information
+are updated in conjunction with newly ingested data. Consequently,
+whenever new flood warnings are raised and assimilated, up-to-date
+
+PAGE 5
+Sustainable Cities and Society 101 (2024) 105113
+5
+M. Hofmeister et al.
+Fig. 1. The World Avatar dynamic knowledge graph. Representing data using ontologies results in the formation of directed graphs, where nodes define entities and data (i.e.,
+concepts or instances) and edges denote their relationships. Computational capabilities to operate on the data, so-called agents, are an integral part of the graph, making it
+inherently dynamic.
+estimates of the total building stock value and population at risk are
+available. While the technical details are discussed elsewhere (Hofmeis-
+ter et al., 2023), this work focuses on the capabilities of the proposed
+framework and the added value for flood risk management.
+3. Use case
+This work aims to address the urgent need to reduce imminent
+risk and impact of flood hazards along three dimensions. While the
+approach is generally applicable to the entire UK, this proof of concept
+focuses on King’s Lynn, a mid-size coastal town in the East of England:
+Firstly, flood related data from numerous sources is instantiated
+using consistent knowledge models, enabling interoperability between
+previously isolated information and creating a more holistic perspective
+to evaluate flood risk. Connecting complementary data enables both hu-
+mans and software agents to make better fact-based decisions, e.g., by
+bringing together data about potential flood events (i.e., severity, areal
+extent) with data about the built environment (i.e., building locations,
+building usages, property values), or allowing plausibility checks of
+sensor readings across multiple sources (e.g., verifying rising river levels
+with precipitation data from another source). A uniform query and
+visualisation interface for the connected dataset is provided to ease
+access to cross-domain insights about (imminent) flood events (e.g.,
+understand which building types are mostly affected).
+Secondly, the Environment Agency (EA) frequently issues alerts
+and warnings for potentially hazardous flood situations; however, such
+flood warnings lack information about anticipated impacts on people
+and buildings. Our infrastructure addresses this gap and facilitates the
+dynamic integration of new data as well as automated (re-)assessments
+of all dependent information within the KG. This includes automatic
+impact re-estimations whenever flood warnings are issued or any other
+relevant input data gets updated, providing an up-to-date view of the
+situation at all times.
+Thirdly, the very same infrastructure also supports strategic analy-
+ses beyond the dynamic assessment of immediate flood impacts. TWA
+can be used to understand how flood-induced infrastructure failures
+cascade across different utility networks to identify critical nodes and
+potential weak points. Together with strategic flood risk maps provided
+by EA this can help to increase overall flood resilience and contingency
+planning.
+3.1. Public data sources
+A thorough search for open data sources related to built infrastruc-
+ture, environmental measurements, and flood data has been conducted,
+with a primary focus on the vicinity of King’s Lynn. Several static
+sources and application programming interfaces (APIs) have been iden-
+tified and are summarised below. Tables 1 and 2 offer an overview
+of the considered data feeds, with additional details provided below.
+For a comprehensive discussion on data instantiation, please refer to
+Hofmeister et al. (2023).
+3.1.1. Building data
+The Ordnance Survey (OS) is the national mapping agency of Great
+Britain, responsible for producing and disseminating geospatial data
+for government and public use (Ordnance Survey, 2022). It provides
+several open (e.g., OpenMap Local) and premium (i.e., Building Height
+Attribute) datasets describing the physical characteristics of the built
+environment in various levels of detail. While the Building Height At-
+tribute (BHA) data represents the most granular data about individual
+buildings, including their base polygons, building heights, and ground
+elevation, the OpenMap Local contains building data on a more ag-
+gregated level and lacks information about building heights. Premium
+datasets are generally licence restricted; however, made available via
+Digimap (EDINA Digimap Ordnance Survey Service, 2022) for educational
+and research purposes. It has been observed that some buildings are
+only contained in either of the two datasets. Therefore, both the BHA
+and OpenMap Local data have been geospatially merged to create
+the most comprehensive building coverage possible. Wherever building
+information from both datasets is available, the BHA data is used.
+Consequently, the geospatial building information used in this study
+is mainly based on the OS BHA dataset. Both datasets contain the
+Unique Property Reference Number (UPRN) for each building, which
+constitutes a unique and officially maintained identifier assigned to
+
+PAGE 6
+Sustainable Cities and Society 101 (2024) 105113
+6
+M. Hofmeister et al.
+Table 1
+Publicly available (rather) static data sources considered for instantiation of building
+data.
+Data source
+Instantiated parameters
+Update frequency
+Ordnance Survey
+(via Digimap)
+(Ordnance Survey,
+2022)
+Building footprint
+Building elevation
+Building height
+UPRN
+Initial download and
+static instantiation
+Energy Performance
+Certificate API
+(Department for
+Levelling Up,
+Housing &
+Communities, 2022)
+Property type and built form
+Property usage category
+Address (incl. postcode)
+Number of habitable rooms
+Total floor area
+Energy rating
+UPRN
+Every 4–6 months
+His Majesty’s
+Land Registry (HM
+Land Registry,
+2022a)
+Property sales transaction record
+(i.e., address, sales price, date)
+UK House Price Index
+Monthly
+every addressable location in the UK (i.e., used to cross-link information
+across datasets).
+The Department for Levelling Up, Housing & Communities offers
+open Energy Performance Certificate (EPC) data (Department for Lev-
+elling Up, Housing & Communities, 2022) via three dedicated APIs
+for domestic, non-domestic and display (i.e., mostly public buildings)
+certificates. This data contains property-level information about energy
+efficiency and environmental impact ratings, and recommendations for
+improving energy efficiency. Additionally, it provides details about a
+building’s heating, cooling, and ventilation systems, key construction
+characteristics (i.e., number of rooms, total floor area, building type,
+etc.), high-level usage classification, address and location details, and
+is updated every four to six months. The EPC data can be used to
+enrich the sole geospatial building representation from OS (i.e., via
+UPRN matching) with key features required to conduct energy analyses
+or estimate property prices. Available data comprises EPCs issued for
+domestic and non-domestic buildings constructed, sold or let since
+2008 and contains approximately 60% of the housing stock in England.
+Despite a quite homogeneous coverage across all regions, the data
+should not be interpreted as a complete representation of the building
+stock in England.
+His Majesty’s Land Registry publishes several public datasets related
+to residential property sales, namely the Price Paid Data and the UK
+House Price Index (UKHPI) (HM Land Registry, 2022a). The Price Paid
+Data tracks residential property sales in England and Wales, with new
+transactions being added every month (HM Land Registry, 2022b). Data
+is captured for single residential properties that have been sold and
+lodged with Land Registry since 1995, making it a reliable source of
+house price information with currently more than 24 million records.
+The recorded data contains actual prices and transaction dates, together
+with full address details and the type of property, such as detached,
+semi-detached, terraced or flat. Since UPRN information is not included
+in the recorded data, previous property sales transaction records can be
+combined with further building information via address matching only.
+The UKHPI captures the monthly change in the value of residential
+properties (i.e., with regards to a base of 100 set to January 2015)
+on different levels of geospatial granularity (HM Land Registry, 2022c)
+(details in Appendix A.1).
+3.1.2. Environmental sensor data
+The UK Meteorological Office (abbreviated as Met Office) provides
+a collection of near real-time observation and forecast weather in-
+formation through its public API known as DataPoint (Met Office,
+2022). DataPoint includes observations for approximately 140 sites and
+forecasts for approximately 6,000 sites across the UK. Actual weather
+observations are provided with hourly resolution for the past 24 h,
+while forecasts are created with daily and three-hourly resolution for
+the next five days. Both data feeds get updated hourly. Observation
+reports are recorded in real time by the Met Office Monitoring System,
+and reported parameters depend on the physical instrumentation in-
+stalled at each site. It needs to be noted that the published observation
+data has not yet been subject to final quality control by the Met Office.
+Table 2 provides an overview of all available weather parameters.
+The UK Air Information Resource (UK-AIR) collects data from a
+network of air quality sensors across the UK, providing real-time and
+historical information on pollutants, such as nitrogen and sulphur ox-
+ides, particulate matter (i.e., PM2.5 and PM10), and ozone, via an open
+machine-readable Sensor Observation Service (SOS) (UK-AIR Sensor
+Observation Service (Beta release), 2023). There are two types of
+monitoring networks: automatic and non-automatic. While automatic
+networks provide hourly pollutant concentrations collected from in-
+dividual sites using modems, non-automatic networks measure less
+frequently (i.e., daily, weekly, or monthly) using physical collection
+methods like diffusion tubes or filters. There are around 300 EA man-
+aged monitoring sites across the UK as part of a national monitoring
+strategy. Those sites are organised into several networks focusing on
+particular observation tasks, and further complemented with locally-
+managed monitoring networks, including sites operated by local au-
+thorities, industry partners, and airports. The location and purpose of
+these locally-managed sites differ from the national network and are
+subject to different regulations. The data from these sites are stored
+in various databases operated by different custodians and are collected
+from publicly available online resources or provided to UK AIR volun-
+tarily via a dedicated API. UK-AIR provides an interactive monitoring
+map to access the data from both national and locally run networks:
+The map includes data from the majority of automatic network stations
+as well as some non-automatic ones. Additionally, approximately 80%
+of the automatic sites from local authorities are available on the map.
+However, it should be noted that not all local networks, for example
+King’s Lynn and West Norfolk, are available via the SOS.
+3.1.3. Flood monitoring data
+The EA offers several API endpoints with (near) real-time informa-
+tion related to flooding and flood risk: The Real Time flood-monitoring
+API (Department for Environment Food & Rural Affairs, 2021a) pro-
+vides a listing of all current flood alerts and warnings as well as
+information about flood areas to which those apply, including relevant
+meta information, such as severity and associated water bodies. The
+same API also includes an endpoint for live readings of water levels
+and flows recorded at various measuring stations along rivers and
+other water bodies. Hydrological data about river levels, river flows,
+groundwater levels, and water quality is provided via EA’s Hydrol-
+ogy API (Department for Environment Food & Rural Affairs, 2021b).
+Moreover, the Flood Forecasting Centre issues a machine-readable daily
+flood risk forecast, assessing the likelihood of flooding 5 days into the
+future (Flood Forecasting Centre, 2017a). All APIs are provided as open
+data under the Open Government Licence.
+River levels and rainfall. The flood-monitoring API provides measure-
+ments of water levels and flow rates as well as information on the
+monitoring stations conducting those measurements. Water levels and
+flow rates are usually measured every 15 min. However, the actual
+data transfer frequency depends on the monitoring station and the
+current level of flood risk, but typically occurs once or twice per
+day and usually increases during times of heightened flood risk. The
+latest release of this API, furthermore, provides access to approximately
+1,000 real-time rain gauges (Department for Environment Food & Rural
+Affairs, 2021a), which measure the amount of precipitation (mm) using
+tipping bucket gauges. Due to data protection reasons the geographic
+location of the rainfall monitoring stations has been reduced to a 100 m
+grid.
+The Hydrology API complements the near real-time water level and
+rainfall information from the flood-monitoring API by providing access
+
+PAGE 7
+Sustainable Cities and Society 101 (2024) 105113
+7
+M. Hofmeister et al.
+Table 2
+Publicly available near real-time data sources considered for instantiation of environmental observation data.
+Data source
+Available parameters
+Data resolution
+Spatial
+Temporal
+UK Met
+Office
+DataPoint (Met
+Office, 2022)
+Temperature
+Dew point
+Pressure
+Relative humidity
+Visibility
+Wind speed
+Wind gust
+Wind direction
+Precipitation probability
+UV index
+∼140 observation and
+∼6000 forecast stations
+across the UK
+Observations with hourly
+resolution (past 24 h),
+Forecasts with 3 h
+resolution (next five days),
+both updated hourly
+UK-AIR
+Sensor
+Observation
+Service (UK-AIR
+Sensor Observation
+Service (Beta
+release), 2023)
+Nitrogen dioxide
+Nitrogen monoxide
+Sulphur dioxide
+Carbon monoxide
+Ozone
+PM2.5
+PM10
+∼300 observation
+locations across the UK
+(organised in different
+networks; not all
+locally-managed
+networks published
+via API)
+Observations with hourly
+resolution (including
+historical data)
+River Levels1
+Water level
+River flow rate
+Rainfall
+∼4000 river stations and
+∼1000 rainfall gauges
+across the UK
+Observations with 15 min
+resolution (updated 1–2
+times per day)
+Flood alerts/
+warnings1
+Affected flood area
+Severity
+Warning description
+Warning change log
+(i.e., timestamps of
+changes)
+Entire UK, covering
+specific warning and
+alert areas
+Updates provided every
+15 min
+1 Provided via EA Real Time flood-monitoring API (Department for Environment Food & Rural Affairs,
+2021a).
+to historical water level and flow rate information (Department for
+Environment Food & Rural Affairs, 2021b). The data model differs
+slightly between the two sources and the hydrology data includes flags
+to indicate the quality of the provided data, as its majority is subject
+to (manual) quality control before publishing.
+Flood alerts and warnings. The EA issues a list of currently active flood
+warnings for specific flood warning or alert areas, which is updated
+every 15 min. The provided information for each flood alert or warning
+includes its severity classification, associated water bodies, the source
+of flooding, a continuously updated warning message, and the flood
+area as GeoJSON polygon. Flood alert areas denote geographical areas
+where it is possible for flooding to occur from rivers, sea, or groundwa-
+ter. A single flood alert area may contain a number of flood warning
+areas. Flood warning areas are geographical areas where the EA expects
+flooding to occur and where the flood warning service is provided.
+Specifically, those flood warning areas specify discrete communities at
+risk of flooding. There are four distinct severity levels of decreasing
+magnitude: Level 1 represents a severe flood warning with potential
+danger to life or widespread disruption. Level 2 refers to expected flood-
+ing with immediate actions to be taken. The purpose of such a flood
+warning is to alert people that flooding is expected and they should take
+action to protect themselves and their property. Level 3 denotes a flood
+alert issued to warn people of the possibility of flooding and encourage
+them to be alert and make early preparations. Severity level 4 indicates
+that a previous flood warning is no longer in force. While much of
+the information is provided using stable long term Uniform Resource
+Identifiers (URIs), such as flood areas or measurement stations, some
+resources only exist temporarily. For example, the URI of an individual
+flood alert will only exist and resolve successfully while the alert is in
+force. Both severity and warning message associated with an alert can
+change during its lifetime. And eventually, any alert or warning will
+cease and its URI will no longer resolve.
+Flood guidance statements issued by the Flood Forecasting Centre
+represent the best combined understanding of flood risk based on
+weather forecasts, flood forecasts, catchment conditions, and the oper-
+ational status of flood defences (Flood Forecasting Centre, 2017b). The
+public five day forecast (Flood Forecasting Centre, 2017a) shows the
+high level content of a flood guidance statement, appropriate for a pub-
+lic audience. Compared to immediate flood alerts and warnings, flood
+forecasts are associated with higher uncertainty, both with regards to
+areal extend and anticipated severity.
+3.1.4. Population data
+The OpenPopGrid (Murdock, Harfoot, Martin, Cockings, & Hill,
+2015) provides an open and high resolution (i.e., 10 m × 10 m)
+gridded population dataset for England and Wales based on the Office
+for National Statistics (ONS) 2011 Census as well as OS OpenData.
+It is specifically designed to enhance the spatial representation of
+the published ONS population data, which is originally provided for
+so-called Census Output Areas based on aggregated unit postcodes.
+Using a dasymetric mapping approach, the population is redistributed
+to residential areas based on building polygons in order to derive a
+realistic depiction of where people actually live.
+To address potential issues regarding the age of the dataset, a
+comparison with the continuously updated HDX population map (Face-
+book Connectivity Lab and Center for International Earth Science
+Information Network - CIESIN - Columbia University, 2016) maintained
+by Meta has been conducted. The HDX population map incorpo-
+rates various sources like census data and surveys, and also considers
+anonymised Facebook usage data to estimate population density at a
+high resolution. It is commonly used in public health research and
+humanitarian efforts. The HDX dataset is slightly coarser; however,
+both datasets align well on the Super Output Area Middle Layer (i.e.,
+a typical Census Output Area), with the OpenPopGrid providing ap-
+proximately 4% lower population estimates (details in Appendix A.2).
+Given this small discrepancy, the OpenPopGrid data is still considered
+representative and used in this study due to its greater geospatial
+resolution and expressiveness of where people live.
+3.2. Knowledge graph instantiation
+All relevant data described above are instantiated by an ecosystem
+of software agents as described in Hofmeister et al. (2023), with
+
+PAGE 8
+Sustainable Cities and Society 101 (2024) 105113
+8
+M. Hofmeister et al.
+all agents being deployed collectively in the cloud to ensure reli-
+able service availability. While all agents are described in detail else-
+where (Hofmeister et al., 2023), the flood impact evaluation by the
+Flood Assessment Agent is described briefly in the following: The
+Flood Assessment Agent estimates the number of people and buildings
+as well as the total monetary value of the building stock at risk of
+flooding. The assessment relies on a collection of buildings in the
+vicinity of interest, their corresponding property value estimations, and
+the respective flood warning as geospatial polygon as provided by the
+Environment Agency. The number of affected people is determined by
+conducting a geospatial count over the population density raster data
+within the boundary of the flood polygon. The number of buildings at
+risk is assessed by summing up all buildings located within the flood
+polygon. And the total monetary value at risk is estimated by summing
+up the property market value estimations for all these buildings. For
+unavailable or outdated property market value estimations (i.e., new
+property or market value data has been ingested after the last assess-
+ment for a certain building), an update is requested from the underlying
+agents before including that specific property value in the analysis
+to ensure up to date insights. Each impact assessment is instantiated
+using the Derived Information Framework (Bai et al., 2024), with all
+relevant input instances and involved agents unambiguously marked
+up. This ensures verifiability for all estimated flood impacts by pro-
+viding detailed provenance information at an instance level, including
+all underlying data and agents. While our current evaluation logic is
+intentionally simplistic and concentrates solely on tangible property
+loss for this proof of concept, it showcases the framework’s general
+capabilities for automated impact assessments.
+As this use case focuses on the automated cross-domain flood im-
+pact assessment, both the Hydrology and Flood Forecast APIs briefly
+introduced above are not instantiated. A few further limitations and
+simplifications need to be noted: Firstly, only buildings with a geospa-
+tial representation are considered in this analysis, as the geolocation
+is required to understand which buildings are affected by a certain
+flood warning. Hence, EPC and property sales data is only instantiated
+for buildings with instantiated geospatial representation, using UPRN
+and address matching, respectively. While more than 37,700 buildings
+are instantiated with regards to their geometry, only about 21,200
+(56% of geospatially represented buildings) of them are assigned UPRN
+information. This likely stems from unavailable UPRN information in
+the original OS data (details in Appendix A.3) and appears to affect all
+building types and built forms equally. Since no significant distortion
+could be identified in the distribution of instantiated building stock,
+the available buildings are considered a representative subset and used
+as baseline for further building data enrichment. Based on the in-
+stantiated UPRNs, approximately 14,700 properties could be linked to
+EPC information, of which approximately 11,000 (29% of geospatially
+represented buildings) correspond to buildings (i.e., remaining portion
+referring to individual flats).
+Secondly, the current approach to estimate the market value of
+properties is rather simplistic. It involves scaling the latest historical
+transaction record for a certain property based on the UKHPI or using
+average square metre prices for the respective postcode where no sales
+records are available. However, in reality, numerous factors influence
+real estate values, including local market conditions, property type and
+age, number of rooms, nearby infrastructure, etc.
+Thirdly, the air quality monitoring in the vicinity of King’s Lynn
+belongs to a locally-managed monitoring network not (yet) included in
+the UK-AIR SOS. Hence, no real-time data can be retrieved automati-
+cally via the API. To still demonstrate the general capability, a virtual
+station is instantiated in the town of King’s Lynn, showing actual data
+from the nearest available monitoring site.
+4. Results
+This section describes the results of the proof of concept implemen-
+tation: In Section 4.1 we show how TWA effectively connects previously
+Fig. 2. The World Avatar provides consolidated and scalable access to previously isolated environmental observations, including weather, flooding, and air quality data. Information
+about the built environment, such as buildings, building usages, and property value estimates, complement this perspective.
+
+PAGE 9
+Sustainable Cities and Society 101 (2024) 105113
+9
+M. Hofmeister et al.
+(a) EA Flood Warnings data. A Flood warning was issued at 5pm as a precautionary measure due 
+to heavy rainfall, which was anticipated to persist and result in flooding.
+(b) EA River Levels data. Latest water level readings of affected rivers supported this judgement. 
+(Please note: EA API faces infrequent periods of missing data)
+(c) Met Office data. Anticipated precipitation probability provided further evidence for possible 
+flooding, but also indicated a period of relief thereafter.
+Fig. 3. Actual situation for Cambridge in the evening of 09 March 2023.
+isolated but related information to foster more holistic and fact-based
+decision-making. Data is connected based on aligned knowledge models
+and visualised in an uniform web interface. The automatic assessment
+of potential flood impact based on automatic information cascading
+
+PAGE 10
+Sustainable Cities and Society 101 (2024) 105113
+10
+M. Hofmeister et al.
+is presented in . Section 4.3 exemplifies the extensibility of TWA by
+seamlessly integrating with the more strategic CReDo visualisation,
+facilitating comprehensive short- and long-term analyses within one
+unified system.
+4.1. Enabling cross-domain interoperability
+The World Avatar acts as single point of access to current weather,
+air quality, and flood related information. In the focus area of this use
+case (i.e., the vicinity of King’s Lynn), additional data about the built
+environment, including building usages, location, construction details,
+and previous property sales transactions, are included. The developed
+agent framework aligns and enriches this data by introducing links
+between related entities in order to add a geospatial dimension to
+property sales data (i.e., by combining it with OS and EPC data via
+address matching) and using automated agent tasks to derive up-to-date
+property market value estimates for all instantiated properties. TWA’s
+unified web-based visualisation interface presents this comprehensive
+information in a map-based format, accessible through standard web
+browsers. Fig. 2 provides an illustrative example of the visualisation.
+A consolidated visualisation that bridges the gap between different
+information silos empowers residents of smart cities (as well as soft-
+ware agents) by increasing transparency and ease of access to a wide
+variety of available data. For example, individuals can easily access the
+environmental observations most relevant to them, such as air quality
+or river water levels closest to their home. While such a visualisation
+enhances user experience and promotes data-driven decision-making,
+the actual key benefit of the KG instantiation is the creation of seman-
+tically linked datasets: Meaningful links between related data provide
+further context information, e.g., by linking air pollutant observations
+to equivalent concepts of the European air quality e-Reporting ini-
+tiative (European Environment Information and Observation Network,
+2021) in order to obtain current pollutant limits and protection tar-
+gets. Furthermore, direct inference can be used to assess whether an
+observation from a sensor should trigger an alert or any further action.
+The unified visualisation interface enables users to simultaneously
+view various flood-related data, such as the latest water levels, rainfall
+readings, weather forecasts, and active flood warnings. The consoli-
+dated visualisation provides broader context for individual information
+and helps stakeholders to assess potential flood hazards more holisti-
+cally (see examples provided in Figs. 3 and 4). Additionally, it facilitates
+cross-domain reasoning and enables data plausibility checks across
+multiple data providers.
+Fig. 3 presents an actual situation in Cambridge on the evening of
+09 March 2023: At 5pm, a flood warning was issued as a precautionary
+measure due to rising river levels caused by heavy rainfall and snow
+melt. The forecast indicated that rainfall is expected to continue for the
+next 48 h, which increased the likelihood of flooding on both 09 March
+and 10 March. These predictions were aligned with the live water
+level readings of affected rivers, providing additional confirmation.
+Additionally, the forecast precipitation probability by the Met Office
+supported the warning for ongoing rainfall; however, also suggested
+a period of relief as of the second half of 10 March. Fig. 4 illustrates
+the actual situation in Christchurch Harbour in the afternoon of 08
+March 2023: A flood alert was raised due to the anticipated spring tides,
+which were influenced by strong south-westerly winds. The expected
+tidal surge posed a risk of overtopping the sea defences, potentially
+leading to flooding of roads, farmland, and properties. The forecast
+spring tide levels of 1.31 and 1.34 m aligned closely with the latest
+observations from a nearby river level station. Furthermore, the fore-
+cast wind speeds for 08/09 March from Met Office supported the flood
+warning, although winds were rather expected to be on the higher side
+of Force 4 (13–18 mi/h) on 08 March.
+4.2. Automated cross-domain flood risk assessment
+The World Avatar continuously assimilates latest buildings and
+flood warnings information into the dynamic KG. In conjunction with
+the automatic re-assessment of potential flood impacts, this ensures an
+up-to-date view on the real-world situation at all times. The impact
+estimation considers the number of people at risk, the number of
+potentially affected buildings, and their respective monetary value. Key
+inputs to the assessment include the flood alerts/warning itself (i.e.,
+severity, message, classification), instantiated buildings (i.e., newly
+instantiated buildings, or updated floor area or sales transaction data),
+and the property price index. Any changes in these inputs are automat-
+ically reflected during the next flood impact assessment. The property
+price index is used to re-calibrate historical sales prices of properties to
+their present-day values. In cases of properties without previous sales
+transactions, an average square metre price per postcode is multiplied
+with the total floor area of the building to derive a current market value
+estimate. Hence, a re-assessment may occur even if none of the directly
+affected properties have been updated, but new property information
+for the postcode has become available to refine the previous average
+square metre price.
+The agent based re-assessment is schematically illustrated in Fig. 5
+for the case of a ceasing flood hazard. Real-world updates, including
+changes in flood warning severity, are instantiated into TWA. The Flood
+Assessment Agent automatically detects that its previous assessment
+has become outdated and performs a re-evaluation accordingly. In the
+case of ceasing flood warnings, the agent sets the number of affected
+people and buildings as well as the property value at risk to zero,
+indicating the absence of imminent flood risk.
+Similarly, any changes in property prices (i.e., due to updated prop-
+erty price index data or newly instantiated transaction records) will
+result in an updated impact assessment, as shown in Fig. 6. The figure
+shows two subsequent evaluations side by side: the initial estimation
+following a newly raised flood alert, and the updated assessment after
+an increase in property prices. The initial assessment identifies 3,475
+people and 920 buildings at risk, with an approximate market value
+of £ 330mn (Fig. 6(a)). After the initial assessment, a 20% increase in
+the property price index is instantiated to simulate a rise in the value
+of residential properties. Subsequently, the Flood Assessment Agent
+automatically detects the need for re-evaluation due to the change
+in property prices. Although the number of people and buildings at
+risk remains the same, the total property value at risk increases to
+£ 395mn (Fig. 6(b)). It is important to note that this increase is for
+illustrative purposes and is not based on specific market dynamics.
+However, this scenario demonstrates the system’s dynamic capabilities,
+e.g., to automatically reflect adjustments in the monthly UKHPI in any
+subsequent flood assessment.
+Despite the deliberately simple impact estimation detailed in Sec-
+tion 3.2, the proposed approach aligns with key principles of FEMA’s
+National Flood Insurance Program (Federal Emergency Management
+Agency, 2022), by considering detailed location information and key
+construction characteristics (i.e., property type, floor area). Although
+the current implementation does not consider flood depth or building
+contents information, it provides the general capability to integrate
+more detailed considerations.
+Besides this quantitative assessment, TWA provides further insights
+into the usage categories of potentially affected buildings to understand
+whether hospitals, emergency services or schools are at risk (depicted
+in Fig. 7). This information is crucial to tailor crisis responses and
+ensure timely decision-making. Furthermore, TWA provides the ability
+to store the flood warning history of flood areas in order to understand
+systematic risks and their trends, such as increasing or decreasing
+frequency or severity. Similar to the analysis of near misses in incident
+prevention, this information enhances understanding whether critical
+facilities, like hospitals or emergency services, are situated in locations
+that are increasingly prone to flooding or have previously been affected.
+
+PAGE 11
+Sustainable Cities and Society 101 (2024) 105113
+11
+M. Hofmeister et al.
+(a) EA Flood Warnings data. Flood alert was raised due to expected spring tides, partially as a 
+result of strong (south) westerly winds.
+(b) EA River Levels data. Anticipated spring tide levels of 1.31 and 1.34 m were in line with latest
+observations at near by river level station.
+(c) Met Office data. Forecast wind speeds for 08/09 March supported anticipated exacer-bating 
+effect on upcoming two spring tides.
+Fig. 4. Actual situation for Christchurch Harbour in the afternoon of 08 March 2023.
+Presently, this valuable information is currently unavailable, since all
+flood warnings provided by the real-time flood monitoring API are
+transient URIs (i.e., once a flood warning is lifted, it simply gets
+deleted).
+
+PAGE 12
+Sustainable Cities and Society 101 (2024) 105113
+12
+M. Hofmeister et al.
+Fig. 5. Automatic re-assessment of potential flood impact. Whenever relevant inputs for the flood assessment get updated (i.e., flood warnings change or buildings data in vicinity,
+incl. respective property sales transactions, are updated), an automatic re-assessment of the potential flood impact is triggered. Illustrated for updated flood warning severity, where
+a previously active warning ceases and is finally lifted, resulting in impact assessed as zero.
+(a) Initial flood impact assessment. Based on latest real-world data, the raised flood alert puts 
+3475 people at risk and could affect 920 buildings with an estimated market value of £329.6m.
+(b) Updated flood impact assessment. To simulate changes in latest property prices, the underlying
+property price index is scaled by+20%. The instantiation of an updated flood warning triggers an 
+automatic re-assessment, which is now expected to affect (still) 3475 people as well as 920 buildings;
+however, the estimated market value now sums up to £395.2m.
+Fig. 6. Automatic re-assessment of potential flood impacts for updated property values, i.e., newly instantiated property sales transactions and/or updated property price index
+(side panel metadata mainly to illustrate look and feel of the interface, with all relevant values provided in the captions).
+
+PAGE 13
+Sustainable Cities and Society 101 (2024) 105113
+13
+M. Hofmeister et al.
+Fig. 7. Building types at risk of flooding. The World Avatar provides insights about the usage types of potentially affected buildings to understand whether, e.g., hospitals,
+emergency services or schools are affected. This information is crucial for tailored and timely decision-making and crisis response.
+The proposed framework is well suited to provide actionable in-
+sights during disaster situations. The performance for various scales
+of flooding events has been tested on a virtual machine (4 Intel Xeon
+Gold 6248 CPUs with 2.50 Ghz and 32 GB DIMM RAM) hosted on Digi-
+talOcean, with all agents deployed as individual Docker containers. The
+analysis covered two cases: (1) the instantiation of new flood warnings
+with all other input instances still up to date, and (2) the update of the
+underlying property price index prior to ingesting new flood warnings
+in order to trigger re-assessments of all relevant impact inputs. Tests
+for both cases have been performed for three flood warnings, covering
+approximately 400, 900 and 5100 buildings, respectively. Each test
+has been repeated at least three times to obtain meaningful results.
+As expected, the evaluation time scales linearly with the number of
+affected buildings, with the current implementation processing ap-
+proximately 3–10 buildings per second (i.e., 10 buildings per second
+if all underlying information is still up to date and 3 buildings per
+second if all underlying information requires updating). It should be
+noted, however, that the actual processing time is contingent upon
+the specific use case and is likely to evolve with more sophisticated
+impact estimation methods. Furthermore, the framework is designed
+to be scalable and multiple Flood Assessment Agents could be deployed
+simultaneously to enhance performance as required.
+4.3. Extensible system of systems approach
+So far, this work has demonstrated the automated assessment of
+immediate impacts of potential flooding events to facilitate short-term
+disaster response. However, this represents only one perspective to cope
+with flood hazards. Equally important is a thorough understanding of
+long-term risk exposure and the ability to conduct strategic planning
+and scenario analyses to improve flood preparedness and overall system
+resilience. The previously developed CReDo digital twin addresses ex-
+actly this gap: It uses simulated flood maps (i.e., developed by external
+domain experts (e.g., EA) based on historical flooding events as well
+as climate change projections) to understand the impact of flooding on
+energy, water and telecoms network. Based on flood depth dependent
+asset failure models (Akroyd et al., 2022), it provides insights into
+network interdependencies and investigates failure propagation both
+within and across networks. Since both works are based on TWA, they
+can easily be combined to provide a more comprehensive perspective
+to analyse flood risk and improve both strategic and tactical decision-
+making. Apart from some inherent redundancy (e.g., in situations where
+one secondary substation is supplied by more than one primary substa-
+tion), no further resilience measures, such as smart grid architecture
+with automatic load re-balancing, are currently considered. This omis-
+sion is due to the fact that the use case is based on a synthesised
+non-smart actual network architecture.
+This additional angle towards flood preparedness is illustrated in
+Fig. 8, where a severe flood warning is overlaid with an electrical
+substation located in the affected area to understand how a potential
+flood-imposed failure of this station would affect connected network
+assets. Gained insights help refine potential hazard scenarios, such as
+whether to expect a failure of the telecoms network or how far a disrup-
+tion is likely to travel beyond the flood zone. Furthermore, individual
+asset owners can gain insights into how their networks may influence
+or be influenced by failure cascades in interconnected networks, and
+enable the early detection of potential weak points that require special
+attention during crisis response. This knowledge can improve overall
+system resilience and may shift the focus from emergency response to
+strategic planning, leading to more proactive risk mitigation strategies,
+as previously also suggested by Hay et al. (2017).
+The World Avatar is designed as extensible knowledge model based
+system to integrate and connect diverse digital twins within one uni-
+fied ecosystem of data and agents. Based on this system of systems
+approach, it is able to represent complex systems without the need
+of having one huge monolithic model or platform. Instead, multiple
+connected digital twins provide different complementary perspectives
+on a certain domain or problem to enrich individual capabilities and
+analyses, such as combining tactical flood management with a more
+strategic flood preparedness dimension, or enriching rather static net-
+work failure analyses with further information about likely affected
+people and buildings in the vicinity of out-of-service assets.
+5. Conclusions
+This work demonstrates the benefits of knowledge model based
+approaches, such as the World Avatar dynamic knowledge graph, dur-
+ing disaster situations when timely and evidence-based cross-domain
+
+PAGE 14
+Sustainable Cities and Society 101 (2024) 105113
+14
+M. Hofmeister et al.
+Fig. 8. Extensibility of the World Avatar. Based on knowledge models, TWA provides a suitable ecosystem for multiple connected digital twins to combine cross-domain data
+and enable multi-perspective analyses. Beyond the dynamic assessment of immediate flood risks, the very same system also enables strategic planning and scenario analyses to
+understand potential failure propagation of network infrastructure due to flooding: Illustrated for an electrical substation outage, incl. all further failure cascading. While asset
+outages are determined using failure models based on flood depth (Akroyd et al., 2022), this figure shows an overlay with a severe flood warning for sole illustration purposes.
+insights and context-aware decisions are required. An ecosystem of
+autonomous software agents continuously ingests and connects previ-
+ously fragmented yet related real-world data from multiple APIs (i.e.,
+environmental sensor networks, energy performance certificates, and
+property sales data) to enhance the value of isolated information and
+foster more holistic situational awareness for flooding scenarios. TWA’s
+unified visualisation framework provides aligned and consolidated ac-
+cess to these previously isolated data and empowers people with a more
+comprehensive view of the world and current situation around them,
+for instance a consolidated view of environmental observations, in-
+cluding weather, air quality, and river level readings. Additionally, the
+interplay of multiple interconnected agents provides an infrastructure
+to ensure automated information cascading, which is showcased for the
+automatic re-assessment of potential impacts of raised flood warnings
+with regards to people and buildings at risk whenever relevant input
+data changes. Although multiple flood monitoring tools, maps, and
+even warning services exist, this dynamism and cross-domain assess-
+ment represents a novelty to the best of our knowledge. The primary
+contribution of this work is the technological capability behind the as-
+sessment, with the underlying evaluation methodology being adaptable
+for refinement as necessary.
+This proof of concept also highlights the potential of the World
+Avatar as a versatile flood management and impact assessment tool,
+supporting both tactical and strategic decision-making. While most
+other tools focus solely on flood monitoring or strategic risk planning,
+the World Avatar is highly extensible and suited to provide multiple
+perspectives on complex cross-domain issues. While the system has ini-
+tially been designed for evaluating the immediate impact of anticipated
+floods, it can also incorporate a long-term perspective by integrating
+strategic flood maps to analyse and improve climate adaptation and
+resilience. The Climate Resilience Demonstrator, previously developed
+by the UK National Digital Twin programme, can be integrated seam-
+lessly to provide insights into infrastructure interdependencies and how
+potential flood-induced system failures could propagate both within but
+also beyond individual networks.
+Limitations. This initial proof of concept concentrates solely on capital
+value at risk, and excludes any operational losses as well as further
+impacts on the social, environmental, or economic domain. Further-
+more, the prediction of flood events is not performed as part of the
+World Avatar, but relies on external warnings issued by domain experts
+from the Environmental Agency. Given the complexity of hydrody-
+namic flood models, this is unlikely to change in the near future, and
+is also not essential to demonstrate the dynamic impact assessment.
+Similarly, this demonstrator focuses on frequently raised flood alerts
+and warnings by the EA rather than evaluating actual flood events.
+The current impact assessment is limited to the number of people and
+buildings at risk, as well as the affected building stock value. Further
+assets such as roads or other infrastructure components are not yet
+included. The evaluation neglects detailed flood depth information and
+damage functions, as this information is not available from the EA,
+and simply estimates the total building stock value at risk in the area
+of the raised flood warning; however, it is important to note that
+the framework’s general capabilities support more complex analyses.
+Notably, the analysis only considers instantiated buildings, which may
+result in an underestimation of the total property value at risk. In
+addition, the implemented property market value estimation method
+could be considered basic, although it is deemed adequate for this
+proof of concept stage. Lastly, the fuzzy address matching currently
+used to link properties with historical sales transactions can further
+be improved, particularly in light of the recent advancement in large
+language models.
+Future work. Future work shall expand the scope of the flood impact
+assessment by (1) considering further affected domains (i.e., human,
+environmental, virtual domains), (2) integrating further data sources,
+and (3) refining the currently simplified evaluation methodology. The
+proposed architecture can easily be adapted to include more elaborate
+analysis, such as economic flows using business revenue and household
+income data, by incorporating additional inputs. Subsequently, the
+assessment of the capital property value can be extended to study the
+total economic value at risk in the flood pathway, a yet underexplored
+area of research. Furthermore, near real-time flood depth information
+should be considered to include meaningful damage functions and
+
+PAGE 15
+Sustainable Cities and Society 101 (2024) 105113
+15
+M. Hofmeister et al.
+further increase the informative value of the gained insights. Based
+on a more comprehensive impact evaluation, the performance of the
+framework shall be validated against historical flood events and model
+sensitivities shall be studied to target further refinement efforts.
+Research data
+All the codes developed are available on The World Avatar GitHub
+repository: https://github.com/cambridge-cares/TheWorldAvatar: The
+source code of all deployed agents is available in the Agentssub-
+directory of the repository. Detailed deployment instructions to repro-
+duce the work are available in the KingsLynnProjectsub-directory of the
+repository.
+Declaration of competing interest
+The authors declare that they have no known competing finan-
+cial interests or personal relationships that could have appeared to
+influence the work reported in this paper.
+Data availability
+Data will be made available on request.
+Acknowledgements
+This research was supported by the National Research Founda-
+tion, Prime Minister’s Office, Singapore under its Campus for Re-
+search Excellence and Technological Enterprise (CREATE) programme.
+A part of this study has been undertaken in the context of DOME 4.0
+project, which has received funding from the European Union’s Horizon
+2020 research and innovation programme under Grant Agreement No
+953163. M. Hofmeister acknowledges financial support provided by
+the Cambridge Trust, United Kingdom and CMCL. M. Kraft gratefully
+acknowledges the support of the Alexander von Humboldt Foundation,
+Germany.
+Attribution statements
+This work contains OS data © Crown copyright and database rights
+2022 (100025252). Furthermore, it contains HM Land Registry data
+© Crown copyright and database right 2020 as well as public sector
+information licenced under the Open Government Licence v3.0. Lastly,
+this showcase uses Environment Agency flood and river level data from
+the real-time data API (Beta).
+Rights retention statement
+For the purpose of open access, the author has applied a Cre-
+ative Commons Attribution (CC BY) licence to any Author Accepted
+Manuscript version arising.
+Appendix
+A.1. UK house price index
+The UKHPI is produced by the Office for National Statistics (ONS)
+and represents a comprehensive housing market index that captures
+changes in house prices, market trends, and regional variations thereof
+across the UK. It utilises a hedonic regression model and mix-adjustment
+techniques to account for composition and property type changes
+between reporting periods. Data from various sources, such as Council
+Tax Valuation, EPCs, and Acorn classification, are incorporated to
+capture key construction, property, and demographic characteristics
+(details about the calculation methodology are provided by HM Land
+Registry (HM Land Registry, 2022c)). Derived values represent nominal
+house price changes and are not inflation adjusted. The index covers all
+residential properties to provide an accurate and timely measure of the
+UK housing market, dating back to January 1995. Property postcodes
+are mapped to higher-level geographies using the ONS Postcode Lookup
+and Postcode Directory to calculate the index at national and regional
+level, as well as for counties, local authorities and London boroughs.
+A.2. Population data comparison
+To ensure meaningfulness of the slightly dated OpenPopGrid (Mur-
+dock et al., 2015) population raster data, a comparison with the
+coarser, but continuously updated HDX (Facebook Connectivity Lab
+and Center for International Earth Science Information Network -
+CIESIN - Columbia University, 2016) population map has been con-
+ducted on the Super Output Area Middle Layer. The relative error
+of just around 4% suggests that the OpenPopGrid still describes the
+current population distribution sufficiently accurate (see Fig. A.9 and
+Table A.3).
+A.3. UPRN coverage
+For each instantiated building, the OS Features API is queried with
+the building’s bounding box to retrieve all enclosed UPRNs. Those
+are then tested against the building’s GroundSurface and lod0FootPrint
+geometries to further filter for intersecting UPRNs only. Remaining
+UPRNs are then instantiated and linked with the respective building(s).
+As illustrated in Fig. A.10 , not all buildings are associated with UPRN
+information. This could be the result of UPRNs falling within the
+bounds of a building but not intersecting its footprint, e.g., those in
+the inner courtyards of a property; however, this cannot be confirmed
+from the figure. Hence, the sparseness of UPRN designations is likely
+attributed to limited UPRN coverage in available OS OpenData.
+Table A.3
+Comparison of OpenPopGrid population raster with 2011 ONS census data as well as continuously updated HDX population
+map for three Super Output Area Middle Layer areas.
+Population estimates
+Relative error
+Super Output
+Area Middle
+Layer
+ONS Census
+2011
+OpenPopGrid
+HDX population
+map
+OpenPopGrid vs.
+HDX
+OpenPopGrid
+vs. ONS
+King’s Lynn and
+West Norfolk
+007
+6701
+5964
+6287
+−5.1%
+−11.0%
+King’s Lynn and
+West Norfolk
+009
+7206
+6946
+7196
+−3.5%
+−3.6%
+King’s Lynn and
+West Norfolk
+011
+11 142
+9726
+10 074
+−3.5%
+−12.7%
+Average
+−4.0%
+−9.1%
+
+PAGE 16
+Sustainable Cities and Society 101 (2024) 105113
+16
+M. Hofmeister et al.
+(a) OpenPopGrid data for King’s Lynn centre
+(b) HDX data for King’s Lynn centre
+(c) OpenPopGrid data for mix of residential and 
+industrial area
+(d) HDX data for mix of residential and industrial 
+area
+Fig. A.9. Visual comparison of OpenPopGrid and HDX population raster data for the town of King’s Lynn: OpenPopGrid data has higher geospatial granularity and resembles
+actual residential areas more precisely.
+Fig. A.10. Comparison of buildings with (green) and without (red) available UPRN information: For buildings with missing UPRN, no identifier intersecting the building’s footprint
+could be retrieved from OS Features API.
+
+PAGE 17
+Sustainable Cities and Society 101 (2024) 105113
+17
+M. Hofmeister et al.
+References
+Akroyd, J., Bhave, A., Brownbridge, G., Christou, E., Hillman, M., Hofmeister, M., et
+al. (2022). CReDo Technical Paper 1: Building a cross-sector digital twin. In Centre
+for digital built britain. http://dx.doi.org/10.17863/CAM.81779.
+Akroyd, J., Mosbach, S., Bhave, A., & Kraft, M. (2021). Universal digital twin - A
+dynamic knowledge graph. Data-Centric Engineering, 2, http://dx.doi.org/10.1017/
+dce.2021.10.
+Bai, J., Lee, K. F., Hofmeister, M., Mosbach, S., Akroyd, J., & Kraft, M. (2024). A
+derived information framework for a dynamic knowledge graph and its application
+to smart cities. Future Generation Computer Systems, 152, 112–126. http://dx.doi.
+org/10.1016/j.future.2023.10.008.
+Bates, P. D., Quinn, N., Sampson, C., Smith, A., Wing, O., Sosa, J., et al. (2021).
+Combined modeling of US fluvial, pluvial, and coastal flood hazard under current
+and future climates. Water Resources Research, 57, http://dx.doi.org/10.1029/
+2020wr028673.
+Berners-Lee, T., Hendler, J., & Lassila, O. (2001). The semantic web. Scientific American,
+284, 28–37.
+Bizer, C., Heath, T., & Berners-Lee, T. (2011). Linked data: The story so far. In A. Sheth
+(Ed.), Semantic services, interoperability and web applications: emerging concepts. IGI
+Global, http://dx.doi.org/10.4018/978-1-60960-593-3.ch008.
+Chadzynski, A., Li, S., Grisiute, A., Chua, J., Hofmeister, M., Yan, J., et al. (2023). Se-
+mantic 3D city interfaces–Intelligent interactions on dynamic geospatial knowledge
+graphs. http://dx.doi.org/10.1017/dce.2023.14.
+Chadzynski, A., Li, S., Grisiute, A., Farazi, F., Lindberg, C., Mosbach, S., et al.
+(2022). Semantic 3D City Agents—An intelligent automation for dynamic geospatial
+knowledge graphs. Energy and AI, 8, Article 100137. http://dx.doi.org/10.1016/j.
+egyai.2022.100137.
+Chadzynski, A., Silvennoinen, H., Grisiute, A., Farazi, F., Mosbach, S., Raubal, M.,
+et al. (2023). Semantic 3D city inferences - multi-domain reasoning on dynamic
+geospatial knowledge graphs. (Submitted for publication). Available from https:
+//como.ceb.cam.ac.uk/preprints/303/.
+Chang, H., Pallathadka, A., Sauer, J., Grimm, N. B., Zimmerman, R., Cheng, C., et
+al. (2021). Assessment of urban flood vulnerability using the social-ecological-
+technological systems framework in six US cities. Sustainable Cities and Society,
+68, Article 102786. http://dx.doi.org/10.1016/j.scs.2021.102786.
+Codestream Solutions Pte Ltd (2023). FloodMapp. Available at https://www.floodmapp.
+com/. (Accessed May 2023).
+Department for Environment Food & Rural Affairs (2021a). Real time flood-monitoring
+API. Available at https://environment.data.gov.uk/flood-monitoring/doc/reference.
+(Accessed Feb 2023).
+Department for Environment Food & Rural Affairs (2021b). Hydrology data API.
+Available at https://environment.data.gov.uk/hydrology/doc/reference. (Accessed
+Apr 2023).
+Department for Levelling Up, Housing & Communities (2022). Energy performance
+of buildings data. Available at https://epc.opendatacommunities.org/docs/api.
+(Accessed Nov 2022).
+Devanand, A., Karmakar, G., Krdzavac, N., Rigo-Mariani, R., Foo, E. Y. S., Karimi, I. A.,
+et al. (2020). OntoPowSys: A power system ontology for cross domain interactions
+in an eco industrial park. Energy and AI, 1, Article 100008. http://dx.doi.org/10.
+1016/j.egyai.2020.100008.
+Digital Twin Hub (2022). Climate resilience demonstrator. Available at https://
+digitaltwinhub.co.uk/credo/credo/. (Accessed May 2023).
+Dorman,
+J.,
+&
+Banerjee,
+N.
+(2016).
+A
+real-time
+flood
+warning
+system.
+Avail-
+able
+at
+https://www.esri.com/about/newsroom/wp-content/uploads/2018/09/a-
+real-time-flood-warning-system.pdf. (Accessed May 2023).
+EDINA digimap ordnance survey service. (2022). Available at https://digimap.edina.ac.
+uk/. (Accessed Nov 2022).
+Ekmekcioğlu, O., Koc, K., & Özger, M. (2022). Towards flood risk mapping based on
+multi-tiered decision making in a densely urbanized Metropolitan city of Istanbul.
+Sustainable Cities and Society, 80, Article 103759. http://dx.doi.org/10.1016/j.scs.
+2022.103759.
+Environment Agency (2009). Flooding in England: A National assessment of flood
+risk.
+Available
+at
+https://assets.publishing.service.gov.uk/government/uploads/
+system/uploads/attachment_data/file/292928/geho0609bqds-e-e.pdf.
+(Accessed
+May 2023).
+Esri
+Disaster
+Response
+Program
+(2023).
+Flooding.
+Available
+at
+https://esri-
+disasterresponse.hub.arcgis.com/pages/flooding. (Accessed May 2023).
+European Commission (2023). European union floods directive. Available at https:
+//environment.ec.europa.eu/topics/water/floods_en. (Accessed May 2023).
+European Commission, Copernicus (2023). European flood awareness system. Available
+at https://www.efas.eu/en. (Accessed May 2023).
+European Environment Information and Observation Network (2021). General multilin-
+gual environmental thesaurus. Available at https://dd.eionet.europa.eu/vocabulary/
+aq/pollutant/view. (Accessed Feb 2022).
+Facebook Connectivity Lab and Center for International Earth Science Information
+Network - CIESIN - Columbia University (2016). United Kingdom: High resolution
+population density maps demographic estimates. In High resolution settlement layer.
+Available
+at
+https://data.humdata.org/dataset/united-kingdom-high-resolution-
+population-density-maps-demographic-estimates/resource/9007503c-5bf3-450f-
+8f3f-ca06682f0192. (Accessed May 2023).
+Federal
+Emergency
+Management
+Agency
+(2022).
+National
+flood
+insurance
+program:
+Risk
+rating
+2.0
+methodology
+and
+data
+sources.
+Available
+at
+https://www.fema.gov/sites/default/files/documents/FEMA_Risk-Rating-
+2.0_Methodology-and-Data-Appendix__01-22.pdf. (Accessed Sep 2023).
+First Street Foundation (2023). Flood factor - defining America’s past, present,
+and future flood risk. Available at https://firststreet.org/risk-factor/flood-factor/.
+(Accessed May 2023).
+Flood Forecasting Centre (2017a). FGS public API. Available at https://api.foursources.
+metoffice.gov.uk/docs/flood-guidance-statement-api-public. (Accessed Apr 2023).
+Flood Forecasting Centre (2017b). Flood guidance statement user guide. Available
+at
+https://www.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/
+business/public-sector/hazard-manager/fgs-user-guide-january-2017-version-
+4.pdf. (Accessed Apr 2023).
+Gill, V., & Stephens, K. (2023). Climate change: Warming could raise UK flood dam-
+age bill by 20%. Available at https://www.bbc.com/news/science-environment-
+64866058. (Accessed May 2023).
+Hammond, M., Chen, A., Djordjević, S., Butler, D., & Mark, O. (2013). Urban flood
+impact assessment: A state-of-the-art review. Urban Water Journal, 12, 14–29.
+http://dx.doi.org/10.1080/1573062x.2013.857421.
+Hay, A., Gómez-Palacio, A., & Martyn, N. (2017). Planning resilient communities. In
+NATO science for peace and security series C: Environmental security (pp. 313–326).
+Netherlands: Springer, http://dx.doi.org/10.1007/978-94-024-1123-2_11.
+Hay, A. H., Karney, B., & Martyn, N. (2019). Reconstructing infrastructure for resilient
+essential services during and following protracted conflict: A conceptual framework.
+International Review of the Red Cross, 101, 1001–1029. http://dx.doi.org/10.1017/
+S1816383120000053.
+Hipel, K. W., Kilgour, D. M., & Fang, L. (2011). Systems methodologies in Vitae Systems
+of Systems. Journal of Natural Disaster Science, 32, 63–77. http://dx.doi.org/10.
+2328/jnds.32.63.
+HM Land Registry (2022a). HM land registry open data. Available at https://
+landregistry.data.gov.uk/. (Accessed Nov 2022).
+HM Land Registry (2022b). Price paid linked data. Available at https://landregistry.
+data.gov.uk/app/root/doc/ppd. (Accessed Nov 2022).
+HM Land Registry (2022c). UK house price index linked data. Available at https:
+//landregistry.data.gov.uk/app/ukhpi/doc. (Accessed Nov 2022).
+Hofmeister, M., Bai, J., Brownbridge, G., Mosbach, S., Lee, K. F., Farazi, F., et al.
+(2023). Semantic agent framework for automated flood assessment using dynamic
+knowledge graphs. (Submitted for publication). Available from https://como.ceb.
+cam.ac.uk/preprints/309/.
+Johnson, J. M., Narock, T., Singh-Mohudpur, J., Fils, D., Clarke, K. C., Saksena, S.,
+et al. (2022). Knowledge graphs to support real-time flood impact evaluation. AI
+Magazine, 43, 40–45. http://dx.doi.org/10.1002/aaai.12035.
+Kraft, M., & Mosbach, S. (2010). The future of computational modelling in reaction
+engineering. Philosophical Transactions of the Royal Society of London A (Mathematical
+and Physical Sciences), 368, 3633–3644. http://dx.doi.org/10.1098/rsta.2010.0124.
+Met Office (2022). MetOffice DataPoint API. Available at https://www.metoffice.gov.
+uk/services/data/datapoint/api-reference. (Accessed Nov 2022).
+Met Office and Environment Agency (2022). Check for flooding. Available at https:
+//check-for-flooding.service.gov.uk/river-and-sea-levels. (Accessed Apr 2023).
+Mohtar, W. H. M. W., Abdullah, J., Maulud, K. N. A., & Muhammad, N. S. (2020).
+Urban flash flood index based on historical rainfall events. Sustainable Cities and
+Society, 56, Article 102088. http://dx.doi.org/10.1016/j.scs.2020.102088.
+Mughal, M. H., Shaikh, Z. A., Wagan, A. I., Khand, Z. H., & Hassan, S. (2021). ORFFM:
+An ontology-based semantic model of river flow and flood mitigation. IEEE Access,
+9, 44003–44031. http://dx.doi.org/10.1109/ACCESS.2021.3066255.
+Murdock, A., Harfoot, A., Martin, D., Cockings, S., & Hill, C. (2015). OpenPopGrid: an
+open gridded population dataset for England and Wales. In GeoData. University of
+Southampton, Available at http://openpopgrid.geodata.soton.ac.uk/. (Accessed Apr
+2023).
+Najafi, M. R., Zhang, Y., & Martyn, N. (2021). A flood risk assessment framework for
+interdependent infrastructure systems in coastal environments. Sustainable Cities and
+Society, 64, Article 102516. http://dx.doi.org/10.1016/j.scs.2020.102516.
+O’Neill, P. (2013). Protecting critical infrastructure by identifying pathways of exposure
+to risk. Technology Innovation Management Review, 3, 34–40.
+O’Neill, P. F. (2017). Building resilience through risk analysis. In NATO science for peace
+and security series C: Environmental security (pp. 451–468). Netherlands: Springer,
+http://dx.doi.org/10.1007/978-94-024-1123-2_17.
+Open Geospatial Consortium (2012). OGC GeoSPARQL - A geographic query language
+for RDF data. Available at https://www.ogc.org/standards/geosparql/. (Accessed
+Sep 2023).
+Ordnance Survey (2022). Ordnance survey data hub. Available at https://osdatahub.
+os.uk/. (Accessed Nov 2022).
+Pour, S. H., Wahab, A. K. A., Shahid, S., Asaduzzaman, M., & Dewan, A. (2020). Low
+impact development techniques to mitigate the impacts of climate-change-induced
+urban floods: Current trends, issues and challenges. Sustainable Cities and Society,
+62, Article 102373. http://dx.doi.org/10.1016/j.scs.2020.102373.
+Rebally, A., Valeo, C., He, J., & Saidi, S. (2021). Flood impact assessments on
+transportation networks: A review of methods and associated temporal and spatial
+scales. Frontiers in Sustainable Cities, 3, http://dx.doi.org/10.3389/frsc.2021.732181.
+
+PAGE 18
+Sustainable Cities and Society 101 (2024) 105113
+18
+M. Hofmeister et al.
+Savage, T., Akroyd, J., Mosbach, S., Hillman, M., Sielker, F., & Kraft, M. (2022).
+Universal digital twin –the impact of heat pumps on social inequality. Advances
+in Applied Energy, 5, Article 100079. http://dx.doi.org/10.1016/j.adapen.2021.
+100079.
+Savage, T., Akroyd, J., Mosbach, S., Krdzavac, N., Hillman, M., & Kraft, M. (2022).
+Universal digital twin: Integration of national-scale energy systems and climate
+data. Data-Centric Engineering, 3, http://dx.doi.org/10.1017/dce.2022.22.
+Sieg, T., & Thieken, A. H. (2022). Improving flood impact estimations. Environmental
+Research Letters, 17, Article 064007. http://dx.doi.org/10.1088/1748-9326/ac6d6c.
+UK-AIR Sensor Observation Service (Beta release) (2023). Department for environ-
+ment food & rural affairs. Available at https://uk-air.defra.gov.uk/data/about_sos.
+(Accessed Apr 2023).
+United Nations (2021). United nations sustainable development goals. Available at
+https://sdgs.un.org/goals. (Accessed May 2023).
+Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., et al. (2016). The FAIR Guiding
+Principles for scientific data management and stewardship. Scientific Data, 3, Article
+160018. http://dx.doi.org/10.1038/sdata.2016.18.
+Wrachien, D. D., Garrido, J., Mambretti, S., & Requena, I. (2012). Ontology for
+flood management: A proposal. In D. Proverbs, S. Mambretti, C. Brebbia, & D.
+D. Wrachien (Eds.), Flood recovery, innovation and response III. WIT Press, http:
+//dx.doi.org/10.2495/FRIAR120011.
+Zhou, X., Eibeck, A., Lim, M. Q., Krdzavac, N., & Kraft, M. (2019). An agent composition
+framework for the J-Park Simulator – a knowledge graph for the process industry.
+Computers & Chemical Engineering, 130, Article 106577. http://dx.doi.org/10.1016/
+j.compchemeng.2019.106577.

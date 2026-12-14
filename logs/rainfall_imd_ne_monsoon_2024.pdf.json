@@ -1,0 +1,11 @@
+{
+  "file": "raw\\rainfall\\imd_ne_monsoon_2024.pdf",
+  "url": "https://mausam.imd.gov.in/chennai/mcdata/ne_monsoon_2024.pdf",
+  "kind": "official seasonal report",
+  "provider": "IMD",
+  "license": "Reuse terms unverified",
+  "retrieved_at": "2026-09-20T05:55:36.774419+00:00",
+  "status": "collected",
+  "bytes": 11382831,
+  "sha256": "1d0589397644605ffe66bfa9d10a6bc35d177bf0b7990ef11a405215740c9eca"
+}

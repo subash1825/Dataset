@@ -1,0 +1,11 @@
+{
+  "file": "raw\\warnings\\bhuvan_portal.html",
+  "url": "https://bhuvan.nrsc.gov.in/nhp/webgis-flood",
+  "kind": "portal",
+  "provider": "NRSC",
+  "license": "Unverified",
+  "retrieved_at": "2026-09-20T06:01:03.349092+00:00",
+  "status": "collected",
+  "bytes": 3516,
+  "sha256": "bff8a69b989b3054b156658e4d097e49fe2f01cdd263cf395e2b15ec048ea141"
+}

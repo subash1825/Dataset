@@ -1,0 +1,4 @@
+Forecast: https://api.open-meteo.com/v1/forecast?latitude=11.748&longitude=79.771&hourly=precipitation,rain,wind_speed_10m,wind_direction_10m&timezone=Asia%2FKolkata&format=csv
+ERA5: https://archive-api.open-meteo.com/v1/archive?latitude=11.748&longitude=79.771&start_date=2010-01-01&end_date=2025-12-31&hourly=precipitation,rain,wind_speed_10m,wind_direction_10m&models=era5&timezone=Asia%2FKolkata&format=csv
+Downloaded 2026-09-14. Forecast is a model snapshot. ERA5 is historical gridded reanalysis, not station observations. Source: Open-Meteo / ECMWF ERA5.
+CWC regional river telemetry: https://nwdp.nwic.gov.in/dataset/68600163-c5a0-4327-aa1a-fa7157b86cce/resource/dc45c606-eaed-4e9e-a4f0-84152ff13e10/download/rwl_tel_hr_cwc_27_2026_2030.csv

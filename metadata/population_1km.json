@@ -1,0 +1,14 @@
+{
+  "source": "ind_pop_2025_CN_1km_R2025A_UA_v1.tif",
+  "year": 2025,
+  "native_resolution_degrees": [
+    0.0083333333,
+    0.0083333333
+  ],
+  "crs": "EPSG:4326",
+  "units": "people per cell",
+  "method": "WorldPop R2025A constrained population; 1km UA is UN adjusted when present",
+  "population_cell_center_sum": 2421213.2168888017,
+  "valid_cells": 4316,
+  "processing": "Native raster mask by district polygon; no interpolation or resampling; boundary cells included by center, so edge approximation remains; no claim of 10m resolution."
+}

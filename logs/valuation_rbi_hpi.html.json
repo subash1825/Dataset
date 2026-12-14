@@ -1,0 +1,11 @@
+{
+  "file": "raw\\valuation\\rbi_hpi.html",
+  "url": "https://rbi.org.in/scripts/PublicationsView.aspx?Id=18086",
+  "kind": "documentation",
+  "provider": "RBI",
+  "license": "Unverified",
+  "retrieved_at": "2026-09-20T06:01:03.349092+00:00",
+  "status": "collected",
+  "bytes": 763741,
+  "sha256": "2c72738c484b32e8b6bcf9b2bca1686793eae7b2f37606f0270ff3334593cdab"
+}

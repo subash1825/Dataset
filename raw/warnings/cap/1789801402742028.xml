@@ -1,0 +1,79 @@
+<cap:alert xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2">
+<cap:identifier>IN-1789801402742028_28</cap:identifier>
+<cap:sender>Rajasthan-SDMA</cap:sender>
+<cap:sent>2026-09-19T12:35:04+05:30</cap:sent>
+<cap:status>Actual</cap:status>
+<cap:msgType>Update</cap:msgType>
+<cap:scope>Public</cap:scope>
+<cap:restriction/>
+<cap:addresses/>
+<cap:note/>
+<cap:references>IMD-Jaipur,IN-1789801402742028_57,2026-09-19T12:32:49+05:30</cap:references>
+<cap:incidents/>
+<cap:info>
+<cap:language>en-IN</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Heavy Rain</cap:event>
+<cap:urgency>Expected</cap:urgency>
+<cap:severity>Moderate</cap:severity>
+<cap:certainty>Possible</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-09-19T12:31:00+05:30</cap:effective>
+<cap:onset>2026-09-19T12:35:04+05:30</cap:onset>
+<cap:expires>2026-09-20T12:31:00+05:30</cap:expires>
+<cap:headline>Thunderstorm,Gusty wind(30-40 kmph) , Heavy Rain is likely to occur at isolated places over Baran, Jhalawar in next 24 hours.</cap:headline>
+<cap:description/>
+<cap:instruction>Please follow SDMA guidelines.</cap:instruction>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1789801402742028</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>Baran,Jhalawar districts of Rajasthan</cap:areaDesc>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>105</cap:value>
+</cap:geocode>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>89</cap:value>
+</cap:geocode>
+<cap:altitude>0.0</cap:altitude>
+<cap:ceiling>0.0</cap:ceiling>
+</cap:area>
+</cap:info>
+<cap:info>
+<cap:language>HI</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Heavy Rain</cap:event>
+<cap:urgency>Expected</cap:urgency>
+<cap:severity>Moderate</cap:severity>
+<cap:certainty>Possible</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-09-19T12:31:00+05:30</cap:effective>
+<cap:onset>2026-09-19T12:35:04+05:30</cap:onset>
+<cap:expires>2026-09-20T12:31:00+05:30</cap:expires>
+<cap:headline>अगले 24 घंटों में बारां और झालावाड़ में कुछ जगहों पर आंधी-तूफान, तेज़ हवाएं (30-40 किमी/घंटा) और भारी बारिश होने की संभावना है।</cap:headline>
+<cap:description/>
+<cap:instruction>Please follow SDMA guidelines.</cap:instruction>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1789801402742028</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>Baran,Jhalawar districts of Rajasthan</cap:areaDesc>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>105</cap:value>
+</cap:geocode>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>89</cap:value>
+</cap:geocode>
+<cap:altitude>0</cap:altitude>
+<cap:ceiling>0</cap:ceiling>
+</cap:area>
+</cap:info>
+</cap:alert>

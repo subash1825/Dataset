@@ -1,0 +1,8 @@
+{
+  "url": "https://sachet.ndma.gov.in/cap_public_website/FetchAllAlertDetails",
+  "retrieved_at": "2026-09-20T06:04:12.220360+00:00",
+  "provider": "NDMA SACHET",
+  "file": "raw\\warnings\\sachet_all_alerts.json",
+  "status": "collected",
+  "bytes": 40842
+}

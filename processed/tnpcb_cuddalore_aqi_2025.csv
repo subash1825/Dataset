@@ -1,0 +1,296 @@
+station_id,station_name,date,aqi,category,source_page,latitude,longitude,kind,quality_flag
+759,Eachankadu Village,2025-01-02,49,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-01-01,57,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-01-03,62,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-01-06,47,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-01-04,62,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-01-07,64,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-01-09,42,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-01-08,60,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-01-10,65,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-01-13,47,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-01-11,61,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-01-14,69,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-01-16,44,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-01-15,67,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-01-17,66,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-01-21,50,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-01-18,60,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-01-20,65,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-01-23,46,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-01-22,65,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-01-24,65,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-01-27,47,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-01-25,63,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-01-28,67,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-01-30,47,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-01-29,62,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-01-31,70,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-02-03,43,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-02-01,60,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-02-04,74,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-02-06,43,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-02-05,66,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-02-07,73,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-02-10,46,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-02-08,62,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-02-11,71,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-02-13,48,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-02-12,66,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-02-14,69,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-02-17,42,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-02-15,66,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-02-18,71,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-02-20,41,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-02-19,70,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-02-21,70,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-02-24,45,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-02-22,65,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-02-25,64,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-02-27,45,Good,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-02-26,67,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-02-28,67,Satisfactory,1,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-03-03,45,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-03-01,65,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-03-04,78,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-03-06,43,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-03-05,69,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-03-07,76,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-03-10,44,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-03-08,64,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-03-11,72,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-03-13,48,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-03-12,68,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-03-14,70,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-03-17,43,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-03-15,67,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-03-18,71,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-03-20,43,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-03-19,71,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-03-21,70,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-03-24,47,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-03-22,67,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-03-25,67,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-03-27,47,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-03-26,69,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-03-28,69,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-03-31,46,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-03-29,70,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-04-03,44,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-04-01,44,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-04-04,66,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-04-06,45,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-04-05,44,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-04-07,74,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-04-10,43,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-04-08,43,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-04-11,64,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-04-13,45,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-04-12,46,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-04-14,60,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-04-17,44,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-04-15,44,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-04-18,67,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-04-20,49,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-04-19,43,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-04-21,71,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-04-24,46,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-04-22,44,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-04-25,62,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-04-27,43,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-04-26,44,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-04-28,65,Satisfactory,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-04-29,43,Good,2,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-05-02,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-05-02,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-05-03,66,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-05-06,45,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-05-05,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-05-07,74,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-05-09,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-05-08,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-05-10,64,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-05-13,45,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-05-12,46,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-05-14,60,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-05-16,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-05-15,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-05-17,67,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-05-21,49,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-05-19,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-05-20,71,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-05-23,46,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-05-22,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-05-24,62,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-05-27,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-05-26,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-05-28,65,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-05-29,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-06-02,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-06-03,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-06-04,66,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-06-05,45,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2023-06-05,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_date_outside_2025_report
+761,Imperial Road,2025-06-06,74,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-06-10,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-06-10,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-06-11,64,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-06-12,45,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-06-12,46,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-06-13,60,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-06-16,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-06-15,47,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-06-18,67,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-06-23,49,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-06-17,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-06-19,71,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-06-24,46,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-06-19,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-06-20,62,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-06-26,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-06-22,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-06-25,65,Satisfactory,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-06-30,44,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-06-25,43,Good,3,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-07-01,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-07-01,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-07-02,66,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-07-03,45,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-07-03,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-07-04,74,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-07-07,58,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-07-08,43,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-07-09,64,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-07-10,38,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-07-10,46,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-07-11,60,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-07-14,49,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-07-15,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-07-16,67,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-07-17,49,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-07-17,43,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-07-18,71,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-07-21,46,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-07-22,43,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-07-23,62,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-07-24,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-07-24,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-07-25,65,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-07-28,46,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-08-04,43,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-08-05,41,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-08-06,63,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-08-07,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-08-07,45,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-08-08,59,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-08-11,43,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-08-12,43,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-08-13,58,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-08-14,46,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-08-14,45,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-08-20,60,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-08-18,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-08-21,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-08-22,57,Satisfactory,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-08-21,45,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-08-26,46,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-08-25,43,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-08-28,46,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-08-28,44,Good,4,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-09-01,43,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-09-02,44,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-09-03,71,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-09-04,44,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-09-04,45,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-09-10,67,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-09-08,43,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-09-09,43,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-09-12,67,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-09-11,46,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-09-11,45,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-09-17,67,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-09-15,44,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-09-16,44,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-09-19,69,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-09-18,45,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-09-18,46,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-09-24,70,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-09-22,43,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-09-23,46,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-09-26,66,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-09-25,44,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-09-25,45,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-09-29,46,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-09-30,43,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-10-05,44,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-10-03,42,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-13,70,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-10-09,57,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-10-06,26,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-14,37,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-10-16,44,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-10-10,38,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-15,41,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-10-20,53,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-10-15,71,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-16,83,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-10-23,58,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-10-26,22,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-17,56,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-10-28,59,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-10-29,42,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-18,85,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-10-31,61,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-19,83,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-20,300,Poor,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-22,25,Good,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-23,121,Moderate,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-24,83,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-25,93,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-26,61,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-10-27,84,Satisfactory,5,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-11-03,44,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-11-04,63,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-11-05,78,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-11-06,50,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-11-06,60,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-11-07,74,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-11-10,49,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-11-11,62,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-11-12,70,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-11-13,49,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-11-13,64,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-11-19,71,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-11-17,49,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-11-19,63,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-11-21,73,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-11-20,51,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-11-25,65,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-11-26,73,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-11-25,65,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-12-04,48,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-12-04,64,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-12-03,87,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-12-08,47,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-12-09,63,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-12-05,85,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-12-11,49,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-12-11,59,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-12-10,85,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-12-15,51,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-12-16,64,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-12-12,78,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-12-18,49,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-12-18,66,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-12-17,79,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-12-22,46,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-12-23,60,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-12-19,85,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-12-25,53,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-12-25,68,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-12-24,85,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-12-29,50,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-12-27,57,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+761,Imperial Road,2025-12-26,84,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+759,Eachankadu Village,2025-12-31,45,Good,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag
+760,Project Office SIPCOT,2025-12-30,61,Satisfactory,6,,,observed AQI aggregate; not pollutant concentration,source_report_no_qc_flag

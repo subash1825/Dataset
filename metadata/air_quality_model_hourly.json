@@ -1,0 +1,18 @@
+{
+  "latitude": 11.700005,
+  "longitude": 79.80002,
+  "generationtime_ms": 0.354766845703125,
+  "utc_offset_seconds": 0,
+  "timezone": "GMT",
+  "timezone_abbreviation": "GMT",
+  "elevation": 7.0,
+  "hourly_units": {
+    "time": "iso8601",
+    "pm10": "\u00ce\u00bcg/m\u00c2\u00b3",
+    "pm2_5": "\u00ce\u00bcg/m\u00c2\u00b3",
+    "carbon_monoxide": "\u00ce\u00bcg/m\u00c2\u00b3",
+    "nitrogen_dioxide": "\u00ce\u00bcg/m\u00c2\u00b3",
+    "sulphur_dioxide": "\u00ce\u00bcg/m\u00c2\u00b3",
+    "ozone": "\u00ce\u00bcg/m\u00c2\u00b3"
+  }
+}

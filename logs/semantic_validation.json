@@ -1,0 +1,79 @@
+{
+  "active_warning_areas.geojson": {
+    "features": 0,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "buildings_enriched.geojson": {
+    "features": 7194,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "cuddalore_district.geojson": {
+    "features": 1,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "national_alert_polygons_context.geojson": {
+    "features": 166,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "osm_buildings.geojson": {
+    "features": 7194,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "osm_critical_facilities.geojson": {
+    "features": 322,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "osm_landuse_coast.geojson": {
+    "features": 500,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "osm_power.geojson": {
+    "features": 5020,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "osm_roads.geojson": {
+    "features": 45216,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "osm_telecom.geojson": {
+    "features": 3,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "osm_waterways.geojson": {
+    "features": 1173,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "osm_water_assets.geojson": {
+    "features": 21,
+    "out_of_world_coordinate_bounds": 0
+  },
+  "NOAA": {
+    "rows": 3501,
+    "station_time_report_duplicates": 0,
+    "temperature_outside_minus60_60": 0,
+    "negative_wind": 0,
+    "time_parse_failures": 0
+  },
+  "NOAA_rain": {
+    "records": 483,
+    "non_null_depth": 462,
+    "negative_depth": 0,
+    "overlapping_accumulations": "preserved; not summed or interpolated"
+  },
+  "CAMS": {
+    "time_rows": 144,
+    "non_null_PM25": 133,
+    "all_pollutant_null_rows": 11
+  },
+  "building_fields": {
+    "rows": 7194,
+    "ground_elevation_present": 7091,
+    "tagged_height_present": 3,
+    "pin_present": 48,
+    "property_ids_present": 0
+  },
+  "TNPCB": {
+    "rows": 295,
+    "source_date_outside_2025_report": 1
+  }
+}

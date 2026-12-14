@@ -1,0 +1,2 @@
+knowledge_graph/graph.sqlite filter=lfs diff=lfs merge=lfs -text
+raw/existing_project/southern-zone-260913.osm.pbf filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,11 @@
+{
+  "file": "raw\\population\\worldpop_release.pdf",
+  "url": "https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf",
+  "kind": "documentation",
+  "provider": "WorldPop",
+  "license": "CC BY 4.0",
+  "retrieved_at": "2026-09-20T06:00:25.742772+00:00",
+  "status": "collected",
+  "bytes": 568633,
+  "sha256": "1a23e31f49102b599026f29a8a36d62b5507d36131bd37b66ba834b5ad24f243"
+}

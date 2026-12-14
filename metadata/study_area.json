@@ -1,0 +1,23 @@
+{
+  "collection_area": "Cuddalore district",
+  "administrative_level": "ADM2 district",
+  "boundary_source": "geoBoundaries gbOpen IND ADM2; Pathways/lgdirectory",
+  "boundary_year": 2021,
+  "boundary_version": "IND-ADM2-76128533",
+  "crs": "EPSG:4326",
+  "projected_crs": "EPSG:32644",
+  "bbox": [
+    78.87628,
+    11.1505,
+    79.81348,
+    11.90445
+  ],
+  "existing_simulation_bbox": [
+    79.6,
+    11.6,
+    79.9,
+    11.9
+  ],
+  "decision": "Project specifies a coastal bounding box, no administrative city/district polygon. District used as collection envelope; existing simulation box retained separately.",
+  "terrain_limit": "Existing N11E079 terrain tile does not cover western district below longitude 79; partial coverage explicitly named."
+}

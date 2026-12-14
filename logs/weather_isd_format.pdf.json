@@ -1,0 +1,11 @@
+{
+  "file": "raw\\weather\\isd_format.pdf",
+  "url": "https://www.ncei.noaa.gov/data/global-hourly/doc/isd-format-document.pdf",
+  "kind": "documentation",
+  "provider": "NOAA",
+  "license": "US government public data",
+  "retrieved_at": "2026-09-20T06:00:25.742772+00:00",
+  "status": "collected",
+  "bytes": 887431,
+  "sha256": "68c501705fb057f4619a143575a158ab9c5601f16dd9733108142c211e5032f3"
+}

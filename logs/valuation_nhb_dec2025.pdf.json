@@ -1,0 +1,11 @@
+{
+  "file": "raw\\valuation\\nhb_dec2025.pdf",
+  "url": "https://www.nhb.org.in/wp-content/uploads/2026/03/National-Press-Release-RESIDEX-Dec25-DV002.pdf",
+  "kind": "assessment price index proxy; not Cuddalore",
+  "provider": "National Housing Bank",
+  "license": "Public release; reuse terms unverified",
+  "retrieved_at": "2026-09-20T06:05:27.883277+00:00",
+  "status": "collected",
+  "bytes": 239676,
+  "sha256": "0f7b1df3e6488d749cb08cc995eb73f3b0febb81b3420e304722bb6923b337f3"
+}

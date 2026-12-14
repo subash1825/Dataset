@@ -1,0 +1,38 @@
+{
+  "buildings": {
+    "project_id": "Stable RT-OSM prefix plus OSM object type and ID; not UPRN",
+    "source_id": "OSM object type/id",
+    "footprint_area_m2": "EPSG:32644 planar polygon area; not total floor area",
+    "ground_elevation_m": "FABDEM v1.2 terrain sample; modelled, not surveyed",
+    "height": "Unaltered OSM height tag; parse units before use",
+    "property_id": "Unknown; individual properties not identified"
+  },
+  "noaa": {
+    "temperature_c": "Original TMP divided by 10, Celsius",
+    "dew_point_c": "Original DEW divided by 10, Celsius",
+    "pressure_msl_hpa": "SLP divided by 10, hPa",
+    "wind_speed_ms": "WND speed divided by 10, metres per second",
+    "wind_direction_deg": "WND direction degrees from north",
+    "visibility_m": "VIS horizontal visibility in metres",
+    "rainfall_mm": "AA1-4 liquid depth divided by 10; missing sentinel becomes null",
+    "period_hours": "Original rainfall accumulation duration; do not sum overlapping periods",
+    "quality_codes": "Preserved; see raw/weather/isd_format.pdf",
+    "source_dates": "NOAA UTC"
+  },
+  "population": {
+    "units": "people per native cell",
+    "2025_1km": "UN-adjusted constrained R2025A; ~1km native resolution; center-in-polygon clipping"
+  },
+  "aqi": {
+    "AQI": "Unitless TNPCB index; not pollutant concentration",
+    "quality_flag": "Source date inconsistency flagged; coordinates absent"
+  },
+  "warnings": {
+    "severity": "CAP native category, no UK mapping",
+    "empty_subset": "No district-intersecting polygon in complete successfully retrieved snapshot; not observed flood extent"
+  },
+  "river": {
+    "level_m": "Gauge reading in source metres; datum unknown",
+    "quality_flag": "Existing >10m/hour jump heuristic; not source-provided QC"
+  }
+}

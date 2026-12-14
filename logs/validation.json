@@ -1,0 +1,1459 @@
+{
+  "checked_at": "2026-09-20T12:00:52.920647+00:00",
+  "files": [
+    {
+      "file": "processed/active_warning_areas.geojson",
+      "readable": true,
+      "feature_count": 0,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 0
+    },
+    {
+      "file": "processed/air_quality_model_hourly.csv",
+      "readable": true,
+      "rows": 144,
+      "duplicate_rows": 0,
+      "missing_cells": 210,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/building_attributes.csv",
+      "readable": true,
+      "rows": 7194,
+      "duplicate_rows": 0,
+      "missing_cells": 632404
+    },
+    {
+      "file": "processed/buildings_enriched.geojson",
+      "readable": true,
+      "feature_count": 7194,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 7194
+    },
+    {
+      "file": "processed/census_population_2011.csv",
+      "readable": true,
+      "rows": 1,
+      "duplicate_rows": 0,
+      "missing_cells": 0
+    },
+    {
+      "file": "processed/copernicus_dsm_30m_district.tif",
+      "readable": true,
+      "shape": [
+        512,
+        512
+      ],
+      "sample_valid_cells": 262144,
+      "minimum": -94.4129638671875,
+      "maximum": 172.04263305664062
+    },
+    {
+      "file": "processed/copernicus_dsm_30m_district_partial.tif",
+      "readable": true,
+      "shape": [
+        512,
+        512
+      ],
+      "sample_valid_cells": 262144,
+      "minimum": -92.46973419189453,
+      "maximum": 170.17269897460938
+    },
+    {
+      "file": "processed/cuddalore_district.geojson",
+      "readable": true,
+      "feature_count": 1,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 1
+    },
+    {
+      "file": "processed/cwc_cuddalore_river_levels_flagged.csv",
+      "readable": true,
+      "rows": 1682,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/cyclones_tracks_within_500km.csv",
+      "readable": true,
+      "rows": 12561,
+      "duplicate_rows": 0,
+      "missing_cells": 39459,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/era5_hourly_2010_2025.csv",
+      "readable": true,
+      "rows": 140256,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/existing_project/cuddalore_buildings.geojson",
+      "readable": true,
+      "feature_count": 1791,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 1373
+    },
+    {
+      "file": "processed/existing_project/cuddalore_era5_hourly_2010_2025.csv",
+      "readable": true,
+      "rows": 140256,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/existing_project/cuddalore_river_levels.csv",
+      "readable": true,
+      "rows": 1682,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/existing_project/cuddalore_waterways.geojson",
+      "readable": true,
+      "feature_count": 243,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 215
+    },
+    {
+      "file": "processed/existing_project/cuddalore_weather_forecast_2026-09-14.csv",
+      "readable": true,
+      "rows": 168,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/existing_project/cyclone_6h_holdout.csv",
+      "readable": true,
+      "rows": 661,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/existing_project/cyclone_tracks.csv",
+      "readable": true,
+      "rows": 5949,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/existing_project/damage_reference_quality.json",
+      "readable": true
+    },
+    {
+      "file": "processed/existing_project/data_quality.json",
+      "readable": true
+    },
+    {
+      "file": "processed/existing_project/infrastructure.json",
+      "readable": true
+    },
+    {
+      "file": "processed/existing_project/jrc_asia_depth_damage.csv",
+      "readable": true,
+      "rows": 54,
+      "duplicate_rows": 0,
+      "missing_cells": 0
+    },
+    {
+      "file": "processed/existing_project/rainfall_events.json",
+      "readable": true
+    },
+    {
+      "file": "processed/fabdem_30m_district_partial.tif",
+      "readable": true,
+      "shape": [
+        512,
+        512
+      ],
+      "sample_valid_cells": 124957,
+      "minimum": -91.36000061035156,
+      "maximum": 169.08999633789062
+    },
+    {
+      "file": "processed/glofas_discharge_model.csv",
+      "readable": true,
+      "rows": 38,
+      "duplicate_rows": 0,
+      "missing_cells": 114,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/housing_index_proxy_changes.csv",
+      "readable": true,
+      "rows": 2,
+      "duplicate_rows": 0,
+      "missing_cells": 2
+    },
+    {
+      "file": "processed/imd_cuddalore_daily_rainfall.csv",
+      "readable": true,
+      "rows": 32,
+      "duplicate_rows": 0,
+      "missing_cells": 0,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/national_alert_polygons_context.geojson",
+      "readable": true,
+      "feature_count": 166,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 0
+    },
+    {
+      "file": "processed/noaa_rainfall_observations_2025.csv",
+      "readable": true,
+      "rows": 483,
+      "duplicate_rows": 0,
+      "missing_cells": 42,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/noaa_weather_observations_2025.csv",
+      "readable": true,
+      "rows": 3501,
+      "duplicate_rows": 0,
+      "missing_cells": 1025,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/osm_buildings.geojson",
+      "readable": true,
+      "feature_count": 7194,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 7194
+    },
+    {
+      "file": "processed/osm_critical_facilities.geojson",
+      "readable": true,
+      "feature_count": 322,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 322
+    },
+    {
+      "file": "processed/osm_landuse_coast.geojson",
+      "readable": true,
+      "feature_count": 500,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 500
+    },
+    {
+      "file": "processed/osm_power.geojson",
+      "readable": true,
+      "feature_count": 5020,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 5020
+    },
+    {
+      "file": "processed/osm_roads.geojson",
+      "readable": true,
+      "feature_count": 45216,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 45216
+    },
+    {
+      "file": "processed/osm_telecom.geojson",
+      "readable": true,
+      "feature_count": 3,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 3
+    },
+    {
+      "file": "processed/osm_water_assets.geojson",
+      "readable": true,
+      "feature_count": 21,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 21
+    },
+    {
+      "file": "processed/osm_waterways.geojson",
+      "readable": true,
+      "feature_count": 1173,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 1173
+    },
+    {
+      "file": "processed/tnpcb_cuddalore_aqi_2025.csv",
+      "readable": true,
+      "rows": 295,
+      "duplicate_rows": 0,
+      "missing_cells": 590,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/weather_model_hourly.csv",
+      "readable": true,
+      "rows": 168,
+      "duplicate_rows": 0,
+      "missing_cells": 168,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "processed/weather_stations.csv",
+      "readable": true,
+      "rows": 3,
+      "duplicate_rows": 0,
+      "missing_cells": 6
+    },
+    {
+      "file": "processed/worldcover_2021_district.tif",
+      "readable": true,
+      "shape": [
+        512,
+        512
+      ],
+      "sample_valid_cells": 113459,
+      "minimum": 10.0,
+      "maximum": 95.0
+    },
+    {
+      "file": "processed/worldpop_2025_1km_district.tif",
+      "readable": true,
+      "shape": [
+        91,
+        113
+      ],
+      "sample_valid_cells": 4316,
+      "minimum": 1.022085529061975e-20,
+      "maximum": 8488.283203125
+    },
+    {
+      "file": "raw/air_quality/cams_forecast.json",
+      "readable": true
+    },
+    {
+      "file": "raw/air_quality/cpcb_portal.html",
+      "readable": true
+    },
+    {
+      "file": "raw/air_quality/tnpcb_cuddalore_2025.pdf",
+      "readable": true,
+      "pages": 6
+    },
+    {
+      "file": "raw/boundary/india_adm2.geojson",
+      "readable": true,
+      "feature_count": 735,
+      "invalid_geometries": 0,
+      "empty_geometries": 0,
+      "district_intersections": 8
+    },
+    {
+      "file": "raw/cyclone/ibtracs_NI_v04r01.csv",
+      "readable": true,
+      "rows": 62848,
+      "duplicate_rows": 0,
+      "missing_cells": 931,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "raw/existing_project/copernicus_dsm_n11_e079.tif",
+      "readable": true,
+      "shape": [
+        512,
+        512
+      ],
+      "sample_valid_cells": 262144,
+      "minimum": -90.80477142333984,
+      "maximum": 234.23208618164062
+    },
+    {
+      "file": "raw/existing_project/cuddalore_era5_hourly_2010_2025.csv",
+      "readable": true,
+      "rows": 140258,
+      "duplicate_rows": 0,
+      "missing_cells": 140257
+    },
+    {
+      "file": "raw/existing_project/cuddalore_osm_overpass.json",
+      "readable": true
+    },
+    {
+      "file": "raw/existing_project/cuddalore_weather_forecast_2026-09-14.csv",
+      "readable": true,
+      "rows": 170,
+      "duplicate_rows": 0,
+      "missing_cells": 169
+    },
+    {
+      "file": "raw/existing_project/cwc_east_flowing_rivers_2026_2030.csv",
+      "readable": true,
+      "rows": 26821,
+      "duplicate_rows": 0,
+      "missing_cells": 482
+    },
+    {
+      "file": "raw/existing_project/ibtracs.NI.list.v04r01.csv",
+      "readable": true,
+      "rows": 62848,
+      "duplicate_rows": 0,
+      "missing_cells": 931,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "raw/existing_project/reference/cuddalore_ddmp_2025_part1.pdf",
+      "readable": true,
+      "pages": 190
+    },
+    {
+      "file": "raw/existing_project/reference/cuddalore_ddmp_2025_part2.pdf",
+      "readable": true,
+      "pages": 171
+    },
+    {
+      "file": "raw/existing_project/reference/cuddalore_stormwater_dpr_2017.pdf",
+      "readable": true,
+      "pages": 122
+    },
+    {
+      "file": "raw/existing_project/reference/jrc_global_depth_damage.xlsx",
+      "readable": true
+    },
+    {
+      "file": "raw/existing_project/reference/N11E079_FABDEM_V1-2.tif",
+      "readable": true,
+      "shape": [
+        512,
+        512
+      ],
+      "sample_valid_cells": 262144,
+      "minimum": -93.08000183105469,
+      "maximum": 258.7300109863281
+    },
+    {
+      "file": "raw/existing_project/southern-zone-260913.osm.pbf",
+      "readable": true
+    },
+    {
+      "file": "raw/geoboundaries_discovery.json",
+      "readable": true
+    },
+    {
+      "file": "raw/hydrology/glofas_discharge_model.json",
+      "readable": true
+    },
+    {
+      "file": "raw/imd_api_discovery.html",
+      "readable": true
+    },
+    {
+      "file": "raw/landcover/worldcover_2021_native_window.tif",
+      "readable": true,
+      "shape": [
+        512,
+        512
+      ],
+      "sample_valid_cells": 262144,
+      "minimum": 10.0,
+      "maximum": 95.0
+    },
+    {
+      "file": "raw/nwdp_rain_discovery.json",
+      "readable": true
+    },
+    {
+      "file": "raw/population/district_demography.html",
+      "readable": true
+    },
+    {
+      "file": "raw/population/ind_pop_2025_CN_1km_R2025A_UA_v1.tif",
+      "readable": true,
+      "shape": [
+        512,
+        512
+      ],
+      "sample_valid_cells": 69345,
+      "minimum": 0.0,
+      "maximum": 28497.765625
+    },
+    {
+      "file": "raw/population/worldpop_2025_listing.html",
+      "readable": true
+    },
+    {
+      "file": "raw/population/worldpop_constrained_listing.html",
+      "readable": true
+    },
+    {
+      "file": "raw/population/worldpop_release.pdf",
+      "readable": true,
+      "pages": 10
+    },
+    {
+      "file": "raw/rainfall/imd_district_daily.csv",
+      "readable": true,
+      "rows": 23278,
+      "duplicate_rows": 0,
+      "missing_cells": 845,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "raw/rainfall/imd_ne_monsoon_2024.pdf",
+      "readable": true,
+      "pages": 79
+    },
+    {
+      "file": "raw/terrain/copernicus_n11_e078.tif",
+      "readable": true,
+      "shape": [
+        512,
+        512
+      ],
+      "sample_valid_cells": 262144,
+      "minimum": 60.7845458984375,
+      "maximum": 1620.404296875
+    },
+    {
+      "file": "raw/valuation/nhb_dec2025.pdf",
+      "readable": true,
+      "pages": 1
+    },
+    {
+      "file": "raw/valuation/rbi_hpi.html",
+      "readable": true
+    },
+    {
+      "file": "raw/valuation/tnreginet.html",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/bhuvan_portal.html",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791244499016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791244499016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791244499016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791244499016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791244871017.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791244871017.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791244871017_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791244871017_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791245538016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791245538016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791245538016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789791245538016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789801266164028.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789801266164028.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789801266164028_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789801266164028_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789801402742028.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789801402742028.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789801402742028_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789801402742028_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789803630526038.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789803630526038.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789803630526038_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789803630526038_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789807691103023.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789807691103023.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789807691103023_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789807691103023_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789807692008020.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789807692008020.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789807692008020_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789807692008020_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789808282923032.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789808282923032.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789808282923032_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789808282923032_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821354872017.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821354872017.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821354872017_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821354872017_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821803196010.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821803196010.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821803196010_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821803196010_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821803468010.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821803468010.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821803468010_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789821803468010_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789870648798016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789870648798016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789870648798016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789870648798016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789874720944016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789874720944016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789874720944016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789874720944016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428256016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428256016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428256016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428256016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428471016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428471016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428471016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428471016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428657016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428657016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428657016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875428657016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875479404017.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875479404017.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875479404017_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875479404017_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875845073013.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875845073013.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875845073013_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875845073013_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875846019013.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875846019013.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875846019013_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875846019013_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875846209013.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875846209013.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875846209013_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875846209013_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875859856010.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875859856010.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875859856010_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789875859856010_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876384804016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876384804016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876384804016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876384804016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876385031016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876385031016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876385031016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876385031016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566174013.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566174013.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566174013_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566174013_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566396013.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566396013.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566396013_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566396013_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566555013.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566555013.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566555013_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789876566555013_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877117385035.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877117385035.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877117385035_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877117385035_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877609857016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877609857016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877609857016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877609857016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610075016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610075016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610075016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610075016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610236016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610236016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610236016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610236016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610406016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610406016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610406016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789877610406016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789878240121008.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789878240121008.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789878240121008_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789878240121008_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789878929416017.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789878929416017.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789878929416017_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789878929416017_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879245127017.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879245127017.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879245127017_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879245127017_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879535036023.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879535036023.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879535036023_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879535036023_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879536536020.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879536536020.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879536536020_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879536536020_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879804872016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879804872016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879804872016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879804872016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805082016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805082016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805082016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805082016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805243016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805243016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805243016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805243016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805435027.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805435027.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805435027_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805435027_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805654017.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805654017.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805654017_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805654017_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805845016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805845016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805845016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879805845016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806067016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806067016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806067016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806067016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806301016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806301016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806301016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806301016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806488016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806488016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806488016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806488016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806682016.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806682016.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806682016_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789879806682016_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789880951039008.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789880951039008.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789880951039008_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789880951039008_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881517056008.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881517056008.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881517056008_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881517056008_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881855802017.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881855802017.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881855802017_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881855802017_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881964999008.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881964999008.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881964999008_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789881964999008_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789882288404008.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789882288404008.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789882288404008_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789882288404008_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789883122378008.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789883122378008.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789883122378008_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789883122378008_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789883861115008.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789883861115008.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789883861115008_polygon.headers.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/cap/1789883861115008_polygon.xml",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/sachet_all_alerts.json",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/sachet_feed_page.html",
+      "readable": true
+    },
+    {
+      "file": "raw/warnings/sachet_integration.pdf",
+      "readable": true,
+      "pages": 3
+    },
+    {
+      "file": "raw/weather/isd_format.pdf",
+      "readable": true,
+      "pages": 126
+    },
+    {
+      "file": "raw/weather/isd_station_history.csv",
+      "readable": true,
+      "rows": 29661,
+      "duplicate_rows": 0,
+      "missing_cells": 47297
+    },
+    {
+      "file": "raw/weather/noaa_43329099999_2025.csv",
+      "readable": true,
+      "rows": 1831,
+      "duplicate_rows": 0,
+      "missing_cells": 18544,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "raw/weather/noaa_43331099999_2025.csv",
+      "readable": true,
+      "rows": 1670,
+      "duplicate_rows": 0,
+      "missing_cells": 15152,
+      "unparseable_timestamps": 0
+    },
+    {
+      "file": "raw/weather/openmeteo_forecast.json",
+      "readable": true
+    },
+    {
+      "file": "raw/worldpop_discovery.json",
+      "readable": true
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<cap:alert xmlns:cap="urn:oasis:names:tc:emergency:cap:1.2">
+<cap:identifier>IN-1789803630526038_38</cap:identifier>
+<cap:sender>Andaman-and-Nicobar-SDMA</cap:sender>
+<cap:sent>2026-09-19T13:27:53+05:30</cap:sent>
+<cap:status>Actual</cap:status>
+<cap:msgType>Update</cap:msgType>
+<cap:scope>Public</cap:scope>
+<cap:restriction/>
+<cap:addresses/>
+<cap:note/>
+<cap:references>IMD-Kolkata,IN-1789803630526038_45,2026-09-19T13:10:06+05:30</cap:references>
+<cap:incidents/>
+<cap:info>
+<cap:language>HI</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Very Heavy Rain</cap:event>
+<cap:urgency>Expected</cap:urgency>
+<cap:severity>Severe</cap:severity>
+<cap:certainty>Likely</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-09-19T13:08:00+05:30</cap:effective>
+<cap:onset>2026-09-19T13:27:53+05:30</cap:onset>
+<cap:expires>2026-09-20T13:08:00+05:30</cap:expires>
+<cap:headline>अगले 24 घंटों के दौरान अंडमान एवं निकोबार द्वीप समूह में एक-दो स्थानों पर बहुत भारी वर्षा (12–20 सेमी) के साथ गरज एवं बिजली की बहुत संभावना है। लोगों को सुरक्षित स्थानों पर रहने की सलाह है।</cap:headline>
+<cap:description/>
+<cap:instruction>Please follow SDMA guidelines.</cap:instruction>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1789803630526038</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>Nicobars,North And Middle Andaman,South Andamans districts of Andaman and Nicobar Islands</cap:areaDesc>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>603</cap:value>
+</cap:geocode>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>602</cap:value>
+</cap:geocode>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>632</cap:value>
+</cap:geocode>
+<cap:altitude>0</cap:altitude>
+<cap:ceiling>0</cap:ceiling>
+</cap:area>
+</cap:info>
+<cap:info>
+<cap:language>en-IN</cap:language>
+<cap:category>Met</cap:category>
+<cap:event>Very Heavy Rain</cap:event>
+<cap:urgency>Expected</cap:urgency>
+<cap:severity>Severe</cap:severity>
+<cap:certainty>Likely</cap:certainty>
+<cap:audience>1</cap:audience>
+<cap:effective>2026-09-19T13:08:00+05:30</cap:effective>
+<cap:onset>2026-09-19T13:27:53+05:30</cap:onset>
+<cap:expires>2026-09-20T13:08:00+05:30</cap:expires>
+<cap:headline>Very Heavy rain (12-20 cm) accompanied with thunderstorm and lightning are very likely to occur at one or two places over Andaman and Nicobar Islands in the next 24 hours. People are advised to stay at safe places.</cap:headline>
+<cap:description/>
+<cap:instruction>Please follow SDMA guidelines.</cap:instruction>
+<cap:contact/>
+<cap:parameter>
+<cap:valueName>Polygon URL</cap:valueName>
+<cap:value>https://sachet.ndma.gov.in/cap_public_website/FetchPolygonXMLFile?identifier=1789803630526038</cap:value>
+</cap:parameter>
+<cap:area>
+<cap:areaDesc>Nicobars,North And Middle Andaman,South Andamans districts of Andaman and Nicobar Islands</cap:areaDesc>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>603</cap:value>
+</cap:geocode>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>602</cap:value>
+</cap:geocode>
+<cap:geocode>
+<cap:valueName>LGD District Code</cap:valueName>
+<cap:value>632</cap:value>
+</cap:geocode>
+<cap:altitude>0</cap:altitude>
+<cap:ceiling>0</cap:ceiling>
+</cap:area>
+</cap:info>
+</cap:alert>

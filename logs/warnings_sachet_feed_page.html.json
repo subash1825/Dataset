@@ -1,0 +1,11 @@
+{
+  "file": "raw\\warnings\\sachet_feed_page.html",
+  "url": "https://sachet.ndma.gov.in/CapFeed",
+  "kind": "catalog",
+  "provider": "NDMA",
+  "license": "Unverified",
+  "retrieved_at": "2026-09-20T05:57:39.481641+00:00",
+  "status": "collected",
+  "bytes": 58343,
+  "sha256": "67304056ff13eb9f6d638cdbc68ea9b82dce8bbb05ad65956950d0e5e992c013"
+}

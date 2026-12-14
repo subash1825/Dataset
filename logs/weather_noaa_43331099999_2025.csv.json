@@ -1,0 +1,11 @@
+{
+  "file": "raw\\weather\\noaa_43331099999_2025.csv",
+  "url": "https://www.ncei.noaa.gov/data/global-hourly/access/2025/43331099999.csv",
+  "kind": "observed",
+  "provider": "NOAA ISD",
+  "license": "US government public data",
+  "retrieved_at": "2026-09-20T05:56:52.864314+00:00",
+  "status": "collected",
+  "bytes": 716391,
+  "sha256": "291648609e7745545fb6582ac61e1fbc4f3707478d8916d14cf322893c0c76b6"
+}

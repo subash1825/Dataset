@@ -1,0 +1,23 @@
+{
+  "file": "raw\\landcover\\worldcover_2021_native_window.tif",
+  "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N09E078_Map.tif",
+  "provider": "ESA WorldCover",
+  "license": "CC BY 4.0",
+  "kind": "modelled",
+  "retrieved_at": "2026-09-20T05:59:12.775594+00:00",
+  "transformations": "HTTP range read native pixel-aligned bounding window; no resampling; not full source raster",
+  "status": "collected",
+  "crs": "EPSG:4326",
+  "resolution": [
+    8.333333333333333e-05,
+    8.333333333333333e-05
+  ],
+  "shape": [
+    1,
+    9047,
+    11246
+  ],
+  "bytes": 8447628,
+  "sha256": "8b5dd8f75bc6fe77a6f9bd1b2dc68538b3b13d42b02ec403bc87a395c4c400b4",
+  "nodata": 0.0
+}

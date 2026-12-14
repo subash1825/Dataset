@@ -1,0 +1,51 @@
+{
+  "checkedAt": "2026-09-15T13:17:05.564136+00:00",
+  "sources": [
+    {
+      "file": "data\\raw\\reference\\jrc_global_depth_damage.xlsx",
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC105688/copy_of_global_flood_depth-damage_functions__30102017.xlsx",
+      "license": "JRC 2017; World Bank catalog lists ODbL",
+      "purpose": "Continental vulnerability reference, not local observations",
+      "bytes": 517723,
+      "sha256": "5b944b59167e6cf5215885cccd99fae762c40a2e6c9f8d5b5d2afdad2cf5ddad",
+      "status": "downloaded"
+    },
+    {
+      "file": "data\\raw\\reference\\cuddalore_ddmp_2025_part1.pdf",
+      "url": "https://cdn.s3waas.gov.in/s3a96b65a721e561e1e3de768ac819ffbb/uploads/2025/08/17556024033256.pdf",
+      "license": "Cuddalore District Administration; public download, reuse terms not verified",
+      "purpose": "District planning reference, not asset-level training labels",
+      "bytes": 7919672,
+      "sha256": "9bcd1149266960019508779832377ac0a1d695b9dbdbc27affec52cb45e5e528",
+      "status": "downloaded"
+    },
+    {
+      "file": "data\\raw\\reference\\cuddalore_ddmp_2025_part2.pdf",
+      "url": "https://cdn.s3waas.gov.in/s3a96b65a721e561e1e3de768ac819ffbb/uploads/2025/08/17556049795706.pdf",
+      "license": "Cuddalore District Administration; public download, reuse terms not verified",
+      "purpose": "District planning reference, not verified utility topology",
+      "bytes": 10235904,
+      "sha256": "41c997f6524759a4d5fc57102eec0653053e335863b920e5d5ee91b9dfd326f0",
+      "status": "downloaded"
+    },
+    {
+      "file": "data\\raw\\reference\\cuddalore_stormwater_dpr_2017.pdf",
+      "url": "https://documents1.worldbank.org/curated/en/449811508147665926/pdf/SFG3527-V3-EA-P150395-Box405303B-PUBLIC-Disclosed-10-16-2017.pdf",
+      "license": "World Bank public project document; retain source attribution",
+      "purpose": "Historical engineering reference; proposed works are not verified as-built drains",
+      "bytes": 14459293,
+      "sha256": "ab5e07303b58c2608a1e1645fd5ad4c8f55be49d66cb4ed92ee4f2625c89fe50",
+      "status": "downloaded"
+    },
+    {
+      "file": "data\\raw\\reference\\N11E079_FABDEM_V1-2.tif",
+      "url": "https://data.bris.ac.uk/datasets/s5hqmjcdj8yo2ibzi9b4ew3sn/N10E070-N20E080_FABDEM_V1-2.zip",
+      "archiveMember": "N11E079_FABDEM_V1-2.tif",
+      "status": "downloaded",
+      "bytes": 14244825,
+      "sha256": "882ffb9dee25e81f5af50489d2909861ca487075f4fd0fe66b0db6185d960501",
+      "license": "CC BY-NC-SA 4.0; commercial use requires separate permission",
+      "purpose": "FABDEM v1.2 terrain estimate with forest/building biases removed; not surveyed local terrain"
+    }
+  ]
+}

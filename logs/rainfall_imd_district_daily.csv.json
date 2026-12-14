@@ -1,0 +1,11 @@
+{
+  "file": "raw\\rainfall\\imd_district_daily.csv",
+  "url": "https://nwdp.nwic.gov.in/dataset/9380580f-9bf0-4708-9773-0cea3cbc595a/resource/8752174f-1d17-4aaf-8058-2eb396f50157/download/rainfall_districtwise_daily_imd.csv",
+  "kind": "observed district aggregate",
+  "provider": "IMD/NWIC",
+  "license": "Unspecified by portal",
+  "retrieved_at": "2026-09-20T05:55:36.774419+00:00",
+  "status": "collected",
+  "bytes": 3876129,
+  "sha256": "54a3ae04386eb8ab29471d7261df4887f25f805319836bfe798d75379f1b9019"
+}

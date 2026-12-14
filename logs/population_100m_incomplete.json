@@ -1,0 +1,8 @@
+{
+  "bytes_received": 734003200,
+  "expected_bytes": 778106191,
+  "sha256_of_incomplete_file": "a3c40f61edfcbf85943168297bbe3413c4f0fb2244916baf0f5ed6729dd4aa1d",
+  "status": "download timed out; three range-resume attempts returned 200 full file instead of 206; incomplete TIFF not readable",
+  "substitution": "WorldPop R2025A native 1km UN-adjusted 2025 raster successfully downloaded",
+  "partial_file": "removed after recording evidence"
+}

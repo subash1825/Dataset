@@ -1,0 +1,11 @@
+{
+  "file": "raw\\boundary\\india_adm2.geojson",
+  "url": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson",
+  "kind": "mapped",
+  "provider": "geoBoundaries",
+  "license": "ODbL 1.0",
+  "retrieved_at": "2026-09-20T05:55:36.774419+00:00",
+  "status": "collected",
+  "bytes": 48317735,
+  "sha256": "8bef6929fd65432e7dc775e7c44473e84efff064ebddbfd6b834e6291546db40"
+}

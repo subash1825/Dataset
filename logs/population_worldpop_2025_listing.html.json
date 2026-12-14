@@ -1,0 +1,11 @@
+{
+  "file": "raw\\population\\worldpop_2025_listing.html",
+  "url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/IND/v1/100m/",
+  "kind": "catalog",
+  "provider": "WorldPop",
+  "license": "CC BY 4.0",
+  "retrieved_at": "2026-09-20T05:56:52.864314+00:00",
+  "status": "collected",
+  "bytes": 1134,
+  "sha256": "7b174fd38e236fc7f7e4257a972dc2f95cfaed6d847c820d3bfb26eb3edcb48b"
+}

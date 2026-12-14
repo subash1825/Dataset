@@ -1,0 +1,11 @@
+{
+  "file": "raw\\population\\worldpop_constrained_listing.html",
+  "url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/IND/v1/100m/constrained/",
+  "kind": "catalog",
+  "provider": "WorldPop",
+  "license": "CC BY 4.0",
+  "retrieved_at": "2026-09-20T05:57:39.481641+00:00",
+  "status": "collected",
+  "bytes": 1207,
+  "sha256": "a40f71f1e87ec12bb5fa671e7d8ccb8cd53ed7b4733a5f9c6c7879bd8b598ad0"
+}

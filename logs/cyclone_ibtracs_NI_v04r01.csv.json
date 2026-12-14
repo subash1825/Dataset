@@ -1,0 +1,11 @@
+{
+  "file": "raw\\cyclone\\ibtracs_NI_v04r01.csv",
+  "url": "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.NI.list.v04r01.csv",
+  "kind": "best-track synthesis",
+  "provider": "NOAA NCEI",
+  "license": "US government public data",
+  "retrieved_at": "2026-09-20T05:55:36.774419+00:00",
+  "status": "collected",
+  "bytes": 27877743,
+  "sha256": "1e892624f97f5481cddf6b8e9e65be2925fa0a3336f399f5b9fd87fbb463fb78"
+}

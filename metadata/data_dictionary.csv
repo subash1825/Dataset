@@ -1,0 +1,462 @@
+file,field,dtype,non_null,missing,units,description
+processed/air_quality_model_hourly.csv,pm10,float64,133,11,Î¼g/mÂ³,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,pm2_5,float64,133,11,Î¼g/mÂ³,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,carbon_monoxide,float64,133,11,Î¼g/mÂ³,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,nitrogen_dioxide,float64,133,11,Î¼g/mÂ³,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,sulphur_dioxide,float64,133,11,Î¼g/mÂ³,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,ozone,float64,133,11,Î¼g/mÂ³,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,valid_time_utc,str,144,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,latitude,float64,144,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,longitude,float64,144,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,forecast_issue_time_utc,float64,0,144,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/air_quality_model_hourly.csv,source_kind,str,144,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,building,str,7194,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name,str,196,6998,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,source_id,str,7194,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,project_id,str,7194,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,source,str,7194,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,operational_state,float64,0,7194,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,footprint_area_m2,float64,7194,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,property_id,float64,0,7194,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,ground_elevation_method,str,7194,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,ground_elevation_m,float64,7091,103,m,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,height,float64,3,7191,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,building:levels,float64,15,7179,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,addr:housenumber,str,12,7182,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,addr:street,str,32,7162,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,addr:postcode,float64,48,7146,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,building:use,float64,0,7194,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,rooms,float64,0,7194,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,floor_area,float64,0,7194,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,energy_rating,float64,0,7194,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,amenity,str,99,7095,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,denomination,str,18,7176,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,description,str,4,7190,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name:ta,str,13,7181,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,religion,str,62,7132,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,addr:city,str,47,7147,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,addr:housename,str,3,7191,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,area,str,2,7192,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,check_date,str,21,7173,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,website,str,6,7188,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,wikidata,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,wikipedia,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,ele,float64,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,tourism,str,4,7190,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,wheelchair,str,10,7184,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,shop,str,4,7190,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,office,str,4,7190,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,clothes,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,payment:mastercard,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,payment:upi,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,payment:visa,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,second_hand,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,healthcare,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,roof:levels,float64,4,7190,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,addr:place,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,layer,float64,15,7179,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,nohousenumber,str,3,7191,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,air_conditioning,str,3,7191,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,internet_access,str,5,7189,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name:en,str,3,7191,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,bar,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,reservation,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,roof:shape,str,3,7191,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,operator,str,2,7192,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand,str,4,7190,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand:wikidata,str,4,7190,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand:wikipedia,str,4,7190,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,short_name,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name:etymology:wikidata,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,phone,str,4,7190,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,addr:unit,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,roof:material,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,elevation,float64,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,roof:colour,str,2,7192,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,apartment,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,shelter_type,str,5,7189,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,aeroway,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,cooling:method,str,23,7171,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,man_made,str,27,7167,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,opening_hours,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,content,str,2,7192,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,water,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,government,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,addr:name,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,landuse,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,addr:district,str,7,7187,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,house,str,3,7191,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,atm,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand:en,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand:hi,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand:kn,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand:pa,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand:pnb,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand:ur,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,brand:wikipedia:pa,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name:hi,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name:kn,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name:pa,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name:pnb,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name:ur,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,reg_name,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,guest_house,str,2,7192,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,name:ml,str,2,7192,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,cuisine,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,diet:vegetarian,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/building_attributes.csv,start_date,str,1,7193,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/census_population_2011.csv,area,str,1,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/census_population_2011.csv,year,int64,1,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/census_population_2011.csv,population,int64,1,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/census_population_2011.csv,male,int64,1,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/census_population_2011.csv,female,int64,1,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/census_population_2011.csv,urban,int64,1,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/census_population_2011.csv,rural,int64,1,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/census_population_2011.csv,source,str,1,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,Station,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,time,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,level_m,float64,1682,0,m,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,Latitude,float64,1682,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,Longitude,float64,1682,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,River,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,quality_flag,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,inside_district,bool,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,water_level_datum,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cwc_cuddalore_river_levels_flagged.csv,timestamp_timezone,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,SID,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,SEASON,int64,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NUMBER,int64,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BASIN,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,SUBBASIN,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NAME,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,ISO_TIME,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NATURE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,LAT,float64,12561,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,LON,float64,12561,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,WMO_WIND,float64,1925,10636,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,WMO_PRES,float64,1829,10732,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,WMO_AGENCY,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TRACK_TYPE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,DIST2LAND,int64,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,LANDFALL,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,IFLAG,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_AGENCY,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_ATCF_ID,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_RECORD,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_STATUS,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_WIND,float64,4882,7679,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_PRES,float64,2149,10412,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_SSHS,int64,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R34_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R34_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R34_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R34_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R50_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R50_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R50_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R50_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R64_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R64_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R64_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_R64_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_POCI,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_ROCI,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_RMW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_EYE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_GRADE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_R50_DIR,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_R50_LONG,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_R50_SHORT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_R30_DIR,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_R30_LONG,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_R30_SHORT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TOKYO_LAND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,CMA_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,CMA_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,CMA_CAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,CMA_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,CMA_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,HKO_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,HKO_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,HKO_CAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,HKO_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,HKO_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_CAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_R50_DIR,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_R50_LONG,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_R50_SHORT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_R30_DIR,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_R30_LONG,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,KMA_R30_SHORT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEWDELHI_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEWDELHI_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEWDELHI_GRADE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEWDELHI_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEWDELHI_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEWDELHI_CI,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEWDELHI_DP,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEWDELHI_POCI,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_TYPE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_TNUM,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_CI,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_RMW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R34_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R34_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R34_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R34_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R50_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R50_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R50_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R50_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R64_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R64_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R64_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_R64_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_TYPE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_TNUM,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_CI,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_RMW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R34_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R34_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R34_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R34_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R50_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R50_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R50_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R50_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R64_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R64_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R64_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_R64_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_ROCI,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_POCI,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_EYE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_POS_METHOD,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_PRES_METHOD,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NADI_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NADI_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NADI_CAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NADI_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NADI_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,WELLINGTON_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,WELLINGTON_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,WELLINGTON_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,WELLINGTON_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,DS824_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,DS824_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,DS824_STAGE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,DS824_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,DS824_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9636_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9636_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9636_STAGE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9636_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9636_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9635_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9635_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9635_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9635_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,TD9635_ROCI,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEUMANN_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEUMANN_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEUMANN_CLASS,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEUMANN_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,NEUMANN_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,MLC_LAT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,MLC_LON,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,MLC_CLASS,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,MLC_WIND,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,MLC_PRES,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_GUST,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_GUST,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,BOM_GUST_PER,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_GUST,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,REUNION_GUST_PER,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_SEAHGT,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_SEARAD_NE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_SEARAD_SE,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_SEARAD_SW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,USA_SEARAD_NW,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,STORM_SPEED,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,STORM_DIR,str,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/cyclones_tracks_within_500km.csv,distance_to_cuddalore_km,float64,12561,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/era5_hourly_2010_2025.csv,time,str,140256,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/era5_hourly_2010_2025.csv,precipitation (mm),float64,140256,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/era5_hourly_2010_2025.csv,rain (mm),float64,140256,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/era5_hourly_2010_2025.csv,wind_speed_10m (km/h),float64,140256,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/era5_hourly_2010_2025.csv,wind_direction_10m (°),int64,140256,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/era5_hourly_2010_2025.csv,time_utc,str,140256,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/era5_hourly_2010_2025.csv,latitude,float64,140256,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/era5_hourly_2010_2025.csv,longitude,float64,140256,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/era5_hourly_2010_2025.csv,source_kind,str,140256,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_era5_hourly_2010_2025.csv,time,str,140256,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_era5_hourly_2010_2025.csv,precipitation_mm,float64,140256,0,mm,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_era5_hourly_2010_2025.csv,rain_mm,float64,140256,0,mm,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_era5_hourly_2010_2025.csv,wind_kmh,float64,140256,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_era5_hourly_2010_2025.csv,wind_direction_deg,int64,140256,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_river_levels.csv,Station,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_river_levels.csv,time,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_river_levels.csv,level_m,float64,1682,0,m,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_river_levels.csv,Latitude,float64,1682,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_river_levels.csv,Longitude,float64,1682,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_river_levels.csv,River,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_river_levels.csv,quality_flag,str,1682,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_weather_forecast_2026-09-14.csv,time,str,168,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_weather_forecast_2026-09-14.csv,precipitation_mm,float64,168,0,mm,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_weather_forecast_2026-09-14.csv,rain_mm,float64,168,0,mm,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_weather_forecast_2026-09-14.csv,wind_kmh,float64,168,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cuddalore_weather_forecast_2026-09-14.csv,wind_direction_deg,int64,168,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_6h_holdout.csv,time,str,661,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_6h_holdout.csv,observed,float64,661,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_6h_holdout.csv,prediction,float64,661,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_6h_holdout.csv,persistence,float64,661,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,SID,str,5949,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,SEASON,float64,5949,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,ISO_TIME,str,5949,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,LAT,float64,5949,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,LON,float64,5949,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,DIST2LAND,float64,5949,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,USA_WIND,float64,5949,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,STORM_SPEED,float64,5949,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,STORM_DIR,float64,5949,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/cyclone_tracks.csv,time,str,5949,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/jrc_asia_depth_damage.csv,asset_class,str,54,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/jrc_asia_depth_damage.csv,depth_m,float64,54,0,m,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/jrc_asia_depth_damage.csv,damage_fraction,float64,54,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/jrc_asia_depth_damage.csv,source_stddev,float64,54,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/jrc_asia_depth_damage.csv,source_excel_row,int64,54,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/existing_project/jrc_asia_depth_damage.csv,region,str,54,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/glofas_discharge_model.csv,time,str,38,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/glofas_discharge_model.csv,river_discharge,float64,0,38,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/glofas_discharge_model.csv,grid_latitude,float64,38,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/glofas_discharge_model.csv,grid_longitude,float64,38,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/glofas_discharge_model.csv,river_name,float64,0,38,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/glofas_discharge_model.csv,issue_time,float64,0,38,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/housing_index_proxy_changes.csv,geography,str,2,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/housing_index_proxy_changes.csv,period,str,2,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/housing_index_proxy_changes.csv,measure,str,2,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/housing_index_proxy_changes.csv,value,float64,2,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/housing_index_proxy_changes.csv,units,str,2,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/housing_index_proxy_changes.csv,index_base,float64,0,2,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/housing_index_proxy_changes.csv,source,str,2,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/housing_index_proxy_changes.csv,locality_status,str,2,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,State,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,District,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Date,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Daily Actual,float64,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Daily Normal,float64,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Daily Departure Per,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Daily Category,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Week Date,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,"Weekly 
+Actual",float64,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Weekly Normal,float64,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Weekly Departure Per,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Weekly Category,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Cumulative Date,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Cumulative Actual,float64,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Cumulative Normal,float64,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Cumulative Departue Per,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,"Cumulative 
+Category",str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Monthly Date,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Monthly Acutual,float64,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Monthly Normal,float64,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,"Monthly 
+Departure Per",str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,Monthly Category,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,source_kind,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,daily_rainfall_mm,float64,32,0,mm,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,accumulation_hours,int64,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/imd_cuddalore_daily_rainfall.csv,accumulation_end_clock,str,32,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,station_id,int64,483,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,time_utc,str,483,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,latitude,float64,483,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,longitude,float64,483,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,period_hours,float64,462,21,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,rainfall_mm,float64,462,21,mm,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,condition_code,int64,483,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,quality_code,int64,483,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,source_field,str,483,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_rainfall_observations_2025.csv,inside_district,bool,483,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,STATION,int64,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,DATE,str,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,LATITUDE,float64,3501,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,LONGITUDE,float64,3501,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,ELEVATION,float64,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,NAME,str,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,REPORT_TYPE,str,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,QUALITY_CONTROL,str,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,inside_district,bool,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,time_utc,str,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,temperature_c,float64,3499,2,Celsius,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,temperature_c_quality,int64,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,dew_point_c,float64,3501,0,Celsius,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,dew_point_c_quality,int64,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,pressure_msl_hpa,float64,3501,0,hPa,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,pressure_msl_hpa_quality,int64,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,visibility_m,float64,3501,0,m,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,visibility_m_quality,int64,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,wind_direction_deg,float64,2479,1022,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,wind_direction_quality,int64,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,wind_speed_ms,float64,3500,1,m/s,Original source field or explicit derived field; QC codes retain original meanings
+processed/noaa_weather_observations_2025.csv,wind_speed_quality,int64,3501,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,station_id,int64,295,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,station_name,str,295,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,date,str,295,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,aqi,int64,295,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,category,str,295,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,source_page,int64,295,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,latitude,float64,0,295,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,longitude,float64,0,295,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,kind,str,295,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/tnpcb_cuddalore_aqi_2025.csv,quality_flag,str,295,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,temperature_2m,float64,168,0,Â°C,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,relative_humidity_2m,int64,168,0,%,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,dew_point_2m,float64,168,0,Â°C,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,pressure_msl,float64,168,0,hPa,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,surface_pressure,float64,168,0,hPa,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,visibility,float64,168,0,m,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,wind_speed_10m,float64,168,0,km/h,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,wind_gusts_10m,float64,168,0,km/h,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,wind_direction_10m,int64,168,0,Â°,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,precipitation_probability,int64,168,0,%,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,uv_index,float64,168,0,,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,precipitation,float64,168,0,mm,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,rain,float64,168,0,mm,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,valid_time_utc,str,168,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,latitude,float64,168,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,longitude,float64,168,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,forecast_issue_time_utc,float64,0,168,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_model_hourly.csv,source_kind,str,168,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,USAF,int64,3,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,WBAN,int64,3,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,STATION NAME,str,3,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,CTRY,str,3,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,STATE,float64,0,3,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,ICAO,float64,0,3,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,LAT,float64,3,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,LON,float64,3,0,degrees,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,ELEV(M),float64,3,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,BEGIN,int64,3,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,END,int64,3,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,inside_district,bool,3,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings
+processed/weather_stations.csv,distance_to_district_km,float64,3,0,source-defined; see raw/header/metadata,Original source field or explicit derived field; QC codes retain original meanings

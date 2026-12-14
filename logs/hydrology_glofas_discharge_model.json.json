@@ -1,0 +1,11 @@
+{
+  "file": "raw\\hydrology\\glofas_discharge_model.json",
+  "url": "https://flood-api.open-meteo.com/v1/flood?latitude=11.748&longitude=79.771&daily=river_discharge&past_days=31&forecast_days=7",
+  "kind": "modelled river discharge; not gauge observations or official warning",
+  "provider": "GloFAS/Open-Meteo",
+  "license": "CC BY 4.0; Copernicus attribution",
+  "retrieved_at": "2026-09-20T06:13:27.374673+00:00",
+  "status": "collected",
+  "bytes": 951,
+  "sha256": "c89c4f4750883503b8bbcb082d42ed46732dc3f863355dc88e5d7287c5848449"
+}

@@ -1,0 +1,21 @@
+{
+  "bounds": [
+    78.87628,
+    11.1505,
+    79.81348,
+    11.90445
+  ],
+  "area_km2": 3689.9287465459843,
+  "counts": {
+    "buildings": 7194,
+    "roads": 45216,
+    "waterways": 1173,
+    "power": 5020,
+    "water_assets": 21,
+    "telecom": 3,
+    "critical_facilities": 322,
+    "landuse_coast": 500
+  },
+  "excluded_incomplete_ways": 919,
+  "limitations": "OSM incomplete volunteered mapping. Relations not assembled. Ways requiring nodes beyond district bbox plus .03 degrees excluded. Full intersecting geometries retained, not clipped. No operating states or service dependencies inferred."
+}

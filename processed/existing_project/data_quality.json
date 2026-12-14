@@ -1,0 +1,62 @@
+{
+  "policy": "Raw files preserved; no synthetic labels, interpolation, or zero-filling of missing targets.",
+  "files": {
+    "cuddalore_era5_hourly_2010_2025.csv": {
+      "inputRows": 140256,
+      "cleanRows": 140256,
+      "removedRows": 0,
+      "timezone": "UTC",
+      "sourceKind": "reanalysis",
+      "hourlyGaps": 0
+    },
+    "cuddalore_weather_forecast_2026-09-14.csv": {
+      "inputRows": 168,
+      "cleanRows": 168,
+      "removedRows": 0,
+      "timezone": "UTC",
+      "sourceKind": "forecast",
+      "hourlyGaps": 0
+    },
+    "cuddalore_river_levels.csv": {
+      "inputLocalRows": 1724,
+      "cleanRows": 1682,
+      "stations": [
+        "Venganur"
+      ],
+      "latest": "2026-09-02 05:00:00",
+      "timestampConvention": "Source local clock, assumed IST; not joined to rainfall",
+      "hourlyJumpsOver10m": 533,
+      "trainingEligible": false,
+      "note": "Repeated plateaus and hundreds-of-metres hourly jumps need source verification. Gauge is outside the coastal study bounds. Do not train a flood-depth model with these readings."
+    },
+    "cyclone_tracks.csv": {
+      "inputRows": 62848,
+      "cleanRows": 5949,
+      "storms": 272,
+      "windConvention": "USA_WIND, knots, 1-minute sustained",
+      "sampling": "00/06/12/18 UTC, 1980 onward"
+    }
+  },
+  "terrain": {
+    "rows": 80,
+    "columns": 80,
+    "validCells": 6400,
+    "bounds": [
+      79.6,
+      11.6,
+      79.9,
+      11.9
+    ],
+    "method": "Average DSM to approximately 410m grid; no bare-earth correction; zero ocean elevations in DSM are not a coastline mask."
+  },
+  "rawSHA256": {
+    "copernicus_dsm_n11_e079.tif": "aff9e6533c026745f8a18467d1c0adea59a221ea8749e0f01b5b4a85dc9242a3",
+    "cuddalore_era5_hourly_2010_2025.csv": "f1ef1919d803a9f0fb2c381c86d9effc64a34f7060f8277f79b8668772f00a92",
+    "cuddalore_osm_overpass.json": "8a126a4ecf8762f097d97abfdde02fa57975ad65ee4e8680d459c738b71afba9",
+    "cuddalore_weather_forecast_2026-09-14.csv": "075119d61c9f9902e5fedc3edef166185fe98459a24a8f8fdedd7138f3d660b1",
+    "cwc_east_flowing_rivers_2026_2030.csv": "c31d841f776c9608073906b87fa85e2117d0986368b2482ef0d064df6a4fe674",
+    "gpm_imerg_download_manifest.txt": "c66cf3fabeadfdea3b91e01c9b4c6edc96024c6bfb1b20ab6d782f3e65be0dda",
+    "ibtracs.NI.list.v04r01.csv": "1e892624f97f5481cddf6b8e9e65be2925fa0a3336f399f5b9fd87fbb463fb78",
+    "southern-zone-260913.osm.pbf": "fd573b408203f04ceefc6eb35646ce3e49efe41ab392ec30413aef9cda08759d"
+  }
+}

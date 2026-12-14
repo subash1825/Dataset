@@ -1,0 +1,11 @@
+{
+  "file": "raw\\warnings\\sachet_integration.pdf",
+  "url": "https://sachet.ndma.gov.in/docs/Integration_Guide_For_Agencies.pdf",
+  "kind": "documentation",
+  "provider": "NDMA",
+  "license": "Unverified",
+  "retrieved_at": "2026-09-20T06:01:03.349092+00:00",
+  "status": "collected",
+  "bytes": 392140,
+  "sha256": "f730c2441f154df9535535496a2a6991323b3efec009d3ff1f7faa32d5edcb04"
+}

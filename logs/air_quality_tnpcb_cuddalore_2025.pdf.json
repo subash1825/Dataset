@@ -1,0 +1,11 @@
+{
+  "file": "raw\\air_quality\\tnpcb_cuddalore_2025.pdf",
+  "url": "https://tnpcb.gov.in/PDF/About_Us/projects/Air_Quality/AQI/AQI_2025/AQICud2025.pdf",
+  "kind": "observed AQI aggregate",
+  "provider": "TNPCB",
+  "license": "Public report; reuse terms unverified",
+  "retrieved_at": "2026-09-20T06:01:03.349092+00:00",
+  "status": "collected",
+  "bytes": 128780,
+  "sha256": "c1fa6019dc052c51a0adc6e25643b554373e35f8f4719fda1d49ccd38e48a7d3"
+}

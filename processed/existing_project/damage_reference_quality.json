@@ -1,0 +1,25 @@
+{
+  "curveRows": 54,
+  "terrain": {},
+  "buildings": 1791,
+  "waterways": 243,
+  "excludedBoundaryWays": 19,
+  "buildingAttributeCoverage": {
+    "building": 1791,
+    "building:material": 0,
+    "roof:material": 0,
+    "roof:shape": 1,
+    "building:levels": 8,
+    "start_date": 1,
+    "ele": 1,
+    "height": 3,
+    "min_height": 0
+  },
+  "limitations": [
+    "OSM is volunteered and incomplete; null attributes remain unknown. Only wholly contained ways are extracted; relations and boundary-crossing ways are excluded.",
+    "OSM ele is absolute tagged elevation, not floor height above ground.",
+    "JRC continental curves are transferable references, not locally validated training labels.",
+    "FABDEM is an estimated terrain product, not a surveyed drain/channel model; not automatically activated in the coarse screening solver."
+  ],
+  "syntheticTrainingRows": 0
+}
